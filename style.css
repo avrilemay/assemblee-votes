@@ -85,7 +85,7 @@ h2.sous { font-size: 14px; margin-top: 16px; }
 #comparaison text { font-size: 10px; fill: #555; }
 #comparaison text.phrase { fill: #666; }
 .seul #ecran { position: absolute; visibility: hidden; }
-/* Map and Cartogram tabs above the map: radio button hidden, selected tab in bold */
+/* tabs Map and Cartogram above the map: radio button hidden, selected tab in bold */
 #vues { display: flex; gap: 20px; padding: 4px 24px 0; }
 #vues input { display: none; }
 #vues span { font-size: 14px; color: #888; cursor: pointer; }

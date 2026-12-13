@@ -1,11 +1,11 @@
 // load tables, seats panel, search by postcode or name, constituency flies over to the panel
 
-const DATA = "data/"; // data/ next to index.html (links to construction/data in the working folder) so the folder runs alone
-// softer hues 21/11 (saturation x 0.8, bit lighter), purple lightened again in the evening (+0.05), v4:#dc2f55, #ec8a14, #2f9de8, #7a2f8f
+const DATA = "data/"; // data/ next to index.html so the folder runs alone
+// bloc hues, bit softer (saturation x 0.8)
 const BLOCS = [["left", "left", "#ce4c69"], ["centre", "centre", "#d98f36"], ["right", "right", "#4ea0d8"],
                ["rn", "far right", "#8e45a2"], ["other", "others", "#a9adba"]];
 const VACANT = "#eeeeee";
-// full group names (dev 22/11), acronym stays on the charts, full name in text + hover
+// full group names, acronym stays on the charts, full name in text + hover
 const NOMS = {"LFI-NFP": "La France insoumise - Nouveau Front populaire", "GDR": "Gauche démocrate et républicaine",
               "ECOS": "Écologiste et social", "SOC": "Socialistes et apparentés", "DEM": "Les Démocrates",
               "EPR": "Ensemble pour la République", "HOR": "Horizons & Indépendants", "DR": "Droite républicaine",
@@ -40,12 +40,12 @@ Promise.all([
   const population = new Map(circos.map(c => [c.district_id, +c.population || null]));  // for teh size of cartogram squares
 
   // group color : hue of its bloc, lighter for each next group in the bloc
-  const GROUPES = ["LFI-NFP", "GDR", "ECOS", "SOC", "DEM", "EPR", "HOR", "DR", "UDR", "RN", "LIOT", "NI"];  // left -> right like the seat numbers (DEM left of EPR, 22/11), then others
+  const GROUPES = ["LFI-NFP", "GDR", "ECOS", "SOC", "DEM", "EPR", "HOR", "DR", "UDR", "RN", "LIOT", "NI"];  // left -> right like the seat numbers (DEM left of EPR), then others
   const blocDe = new Map([...elu.values()].map(p => [p.group, p.bloc]));
   const nuance = new Map(BLOCS.flatMap(([b, , c]) => {
     const gs = GROUPES.filter(g => blocDe.get(g) === b);
-    // darker far from middle of hemicycle: left side for the left, right side for RN + UDR (21/11)
-    // centre too: DEM near the middle = lightest, EPR, HOR darkest (seat numbers, 22/11)
+    // darker far from middle of hemicycle: left side for the left, right side for RN + UDR
+    // centre too: DEM near the middle = lightest, EPR, HOR darkest (seat numbers)
     const rang = i => b === "rn" || b === "centre" ? gs.length - 1 - i : i;
     return gs.map((g, i) => [g, d3.interpolateRgb(c, "#fff")(0.45 * rang(i) / Math.max(1, gs.length - 1))]);
   }));
@@ -219,7 +219,7 @@ Promise.all([
   // ?seul=1 (only "who votes like whom", for screenshots), ?carte=1 (map instead of cartogram)
   if (params.has("theme")) d3.select("#theme").property("value", params.get("theme")).dispatch("change");
   if (params.has("carte")) d3.select("input[name=vue][value=carte]").property("checked", true).dispatch("change");
-  if (params.has("groupe")) d3.selectAll("#barres rect").filter(m => m.g === params.get("groupe")).dispatch("mouseover");  // mockup : for screenshot of the hover
+  if (params.has("groupe")) d3.selectAll("#barres rect").filter(m => m.g === params.get("groupe")).dispatch("mouseover");  // for screenshot of the hover
   if (params.has("zoom")) carte.zoomer(+params.get("zoom"));
   if (params.has("vue")) carte.voir(...params.get("vue").split(",").map(Number));
   if (params.has("cp")) d3.select("#cp").property("value", params.get("cp")).dispatch("change");

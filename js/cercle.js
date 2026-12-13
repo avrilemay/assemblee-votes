@@ -16,7 +16,7 @@ function creerCercle(d, on) {
   svg.call(zoom).on("dblclick.zoom", null);
   let e = null, feuille, liens = [], choisi = null, montrees = new Set(Object.keys(SORTES));
   let nbProches = 5, disperses = true;  // each deputy linked to its 5 closest (slider 1 to 15), LIOT + NI included
-  let horsGroupe = false; // test 21/11: closest ones only taken outside own group (?hors)
+  let horsGroupe = false; // closest ones only taken outside own group (?hors)
 
   // closest ones for each sure deputy (>= 20 votes on teh topic), no duplicates
   function voisins() {

@@ -1,4 +1,4 @@
-// circle of deputies with edge bundling (lab 4, Holten 2006)
+// circle of deputies with edge bundling (extra example from the prof, INF552 lab 4, Holten 2006)
 
 const DISPERSES = ["LIOT", "NI"];
 const SORTES = {groupe: "within a group", bloc: "between groups of a bloc", hors: "between blocs"};

@@ -1,7 +1,4 @@
-// the district among the 577 on its INSEE indicators: grey density per indicator (Epanechnikov kernel, lab 4,
-// lecture 4, slides 15-17), national median = grey line,district = thin colored line,
-// counted share colored under the curve + short sentence in grey on the right
-// value written on the opposite side of the median so it doesnt cross it
+// constituency profile, density per indicator (lab 4)
 
 const INDICATEURS = [["median_income", "Median income (€)"], ["poverty_rate", "Poverty rate (%)"], ["unemployment", "Unemployment (%)"],
                      ["higher_education", "University degree (%)"], ["executives", "Managers (%)"], ["workers", "Manual workers (%)"],
@@ -12,17 +9,16 @@ const epanechnikov = k => v => Math.abs(v /= k) <= 1 ? 0.75 * (1 - v * v) / k : 
 const densite = (noyau, X, V) => X.map(x => [x, d3.mean(V, v => noyau(x - v))]);
 
 function creerProfil(circos) {
-  const svg = d3.select("#comparaison"), LIGNE = 56, HAUT = 24; // height of a row + of its curve
+  const svg = d3.select("#comparaison"), LIGNE = 56, HAUT = 24;
   const nombre = v => v === "" || v === undefined ? null : +v;
   const parId = new Map(circos.map(c => [c.district_id, c]));
-  // sorted values + curve per indicator, computed once. width taken at draw time
   const lignes = INDICATEURS.map(([col, nom]) => {
     const vals = circos.map(c => nombre(c[col])).filter(v => v !== null && !isNaN(v)).sort(d3.ascending);
     const dom = d3.scaleLinear().domain(d3.extent(vals)).nice().domain(), noyau = epanechnikov((dom[1] - dom[0]) / 12);
     return {col, nom, vals, dom, noyau, courbe: densite(noyau, d3.ticks(dom[0], dom[1], 80), vals), med: d3.median(vals)};
   });
 
-  // the sentense: bigger share, below or above
+  // the sentense
   function rang(l, v) {
     const n = l.vals.length, dessous = l.vals.filter(u => u < v).length / n, dessus = l.vals.filter(u => u > v).length / n;
     if (v === null || isNaN(v)) return {phrase: "no data", cote: null};
@@ -32,7 +28,6 @@ function creerProfil(circos) {
                              : {phrase: `lower than ${Math.round(100 * dessus)} %`, cote: "droite"};
   }
 
-  //couleur = color of deputy's group
   function montrer(id, couleur) {
     const c = parId.get(id);
     svg.html("");
@@ -55,7 +50,6 @@ function creerProfil(circos) {
       const mediane = g.append("line").attr("x1", x(l.med)).attr("x2", x(l.med)).attr("y1", y).attr("y2", y - HAUT).attr("stroke", "#999");
       if (v !== null && !isNaN(v)) {
         g.append("line").attr("x1", x(v)).attr("x2", x(v)).attr("y1", y + 2).attr("y2", y - HAUT - 1).attr("stroke", couleur).attr("stroke-width", 1);
-        // on the oposite side of the median, if it go out of the frame -> other side + median stops under it
         const t = g.append("text").attr("y", y - HAUT + 8).text(d3.format(",.3~r")(v));
         const w = t.node().getComputedTextLength();
         let droite = v >= l.med;

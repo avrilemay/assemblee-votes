@@ -2,7 +2,7 @@ body { margin: 0; background: #fff; color: #222; font-family: sans-serif; font-s
 h1 { font-size: 20px; font-weight: normal; margin: 0 0 10px; }
 h2 { font-size: 17px; font-weight: normal; margin: 0 0 8px; }
 
-/* fixed bar on top: title + two links. no lines except very thin frame around Paris and overseas */
+/* top bar */
 #nav { display: flex; gap: 20px; align-items: baseline; position: fixed; top: 0; left: 0; right: 0; height: 34px; padding: 8px 24px 0;
        background: #fff; z-index: 5; font-size: 14px; }
 #nav span { margin-right: auto; }
@@ -16,11 +16,11 @@ header { padding: 18px 24px 12px; }
 #choix:not(:empty) { margin-top: 8px; }
 #choix input { margin: 2px 6px 2px 0; }
 
-/* map left, panel right, full window height,"who votes like whom" below */
+/* layout */
 #ecran { height: calc(100vh - 42px); min-height: 600px; display: flex; flex-direction: column; }
 main { flex: 1; min-height: 520px; display: grid; grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); }
 #gauche { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
-/* very thin frame around zoomable views + white strip on the left so the mouse wheel still scrolls the page there */
+/* thin frame + white margin */
 #carte { flex: 1; min-height: 0; width: calc(100% - 24px); margin-left: 24px; box-sizing: border-box; border: 0.5px solid #bbb; display: block; }
 #bande { width: calc(100% - 24px); margin-left: 24px; height: 106px; display: block; }
 #info { padding: 4px 8px; min-height: 1.4em; font-family: monospace; font-size: 80%; color: #777; }
@@ -30,9 +30,9 @@ main { flex: 1; min-height: 520px; display: grid; grid-template-columns: minmax(
 .circo:hover { stroke: #222; stroke-width: 1; }
 .circo.choisie { stroke: #000; stroke-width: 1.5; }
 .circo.efface { opacity: 0.06; }
-/* hovered group in the bars: very thin grey outline, light groups (UDR, DEM, NI) were lost among the faded ones */
+/* hovered group */
 .circo.garde { stroke: #777; stroke-width: 0.5; }
-/*vacant seats: hatching*/
+/* vacant seats */
 .circo.vacant { fill: url(#hachures); }
 .departement { fill: none; stroke: #777; stroke-width: 0.7; vector-effect: non-scaling-stroke; pointer-events: none; }
 .villes text { font-size: 10px; fill: #222; stroke: #fff; stroke-width: 3px; paint-order: stroke; pointer-events: none; }
@@ -55,16 +55,16 @@ main { flex: 1; min-height: 520px; display: grid; grid-template-columns: minmax(
 #qui h2 { margin-bottom: 12px; }
 #qui .cmds { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-bottom: 8px; }
 #qui .cmds label { white-space: nowrap; }
-/* circle + matrix sits side by side, screen height under bar and controls */
+/* circle + matrix */
 #duo { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 24px; }
 #cercle { display: block; width: 100%; height: calc(100vh - 220px); min-height: 600px; cursor: grab; box-sizing: border-box; border: 0.5px solid #bbb; }
 #cercle circle { stroke: none; fill-opacity: 0.85; cursor: pointer; }
-#cercle circle.incertain { stroke: #ccc; stroke-width: 0.5; fill-opacity: 1; } /* discreet, shouldnt catch the eye */
+#cercle circle.incertain { stroke: #ccc; stroke-width: 0.5; fill-opacity: 1; }
 #cercle circle.choisi { stroke: #000; stroke-width: 1.5; }
 #cercle path.groupe, #cercle path.bloc, #cercle path.hors { fill: none; stroke-width: 0.8; }
 #cercle path.groupe { stroke: #999; stroke-opacity: 0.12; }
 #cercle path.bloc { stroke-opacity: 0.35; }
-#cercle path.hors { stroke-opacity: 0.4; }  /* color = gradiant from one bloc to the other, cf cercle.js */
+#cercle path.hors { stroke-opacity: 0.4; }
 #cercle path.efface { stroke-opacity: 0.03; }
 #cercle path.du-choisi { stroke: #222; stroke-opacity: 0.9; stroke-width: 1.2; }
 #cercle text { pointer-events: none; }
@@ -75,21 +75,21 @@ main { flex: 1; min-height: 520px; display: grid; grid-template-columns: minmax(
 #matrice { display: block; width: 100%; height: calc(100vh - 220px); min-height: 480px; }
 #qui .radios label { margin-right: 6px; }
 #qui .bulle { font-size: 12px; fill: #222; font-family: monospace; }
-/* hover text above circle + matrix, room for 3 lines so nothing jumps */
+/* hover texts */
 #bulle-cercle, #bulle-matrice { color: #222; min-height: 3.6em; line-height: 1.2em; white-space: pre-line; margin-bottom: 2px;
-  display: flex; flex-direction: column; justify-content: flex-end; } /* text at bottom of its box, close to the view*/
+  display: flex; flex-direction: column; justify-content: flex-end; }
 #qui .etiquette { font-size: 12px; fill: #000; stroke: #fff; stroke-width: 3px; paint-order: stroke; pointer-events: none; }
 h2.sous { font-size: 14px; margin-top: 16px; }
-#cadre-indic { border: 0.5px solid #bbb; padding: 6px 8px; margin-top: 4px; } /* same thin frame as map */
+#cadre-indic { border: 0.5px solid #bbb; padding: 6px 8px; margin-top: 4px; }
 #comparaison { width: 100%; display: block; }
 #comparaison text { font-size: 10px; fill: #555; }
 #comparaison text.phrase { fill: #666; }
 .seul #ecran { position: absolute; visibility: hidden; }
-/* tabs Map and Cartogram above the map: radio button hidden, selected tab in bold */
+/* tabs */
 #vues { display: flex; gap: 20px; padding: 4px 24px 0; }
 #vues input { display: none; }
 #vues span { font-size: 14px; color: #888; cursor: pointer; }
-#vues label:has(input:checked) span { color: #222; font-weight: bold; }  /* only bold, underline was touching the map frame*/
+#vues label:has(input:checked) span { color: #222; font-weight: bold; }
 .cartogramme text { font-size: 10px; fill: #555; pointer-events: none; }
 #barres g.bulle { pointer-events: none; }
 #barres g.bulle rect, #barres g.bulle path { fill: #222; }
@@ -102,24 +102,20 @@ h2.sous { font-size: 14px; margin-top: 16px; }
 
 
 
-/* checkboxes + slider in discrete grey, not the flashy blue of the browser */
+/* grey checkboxes + slider*/
 input[type=checkbox], input[type=range] { accent-color: #8a8a8a; }
 input[type=checkbox] {width: 12px; height: 12px; margin: 0;}
-/*label text in the middle of box/slider, not at the bottom*/
 #qui .cmds label, #traits { display: inline-flex; align-items: center; gap: 4px; }
-/* pastel arrows only when theres more page to scroll */
+/* scroll arrows */
 .fleche { position: fixed; left: calc(50% - 10px); width: 20px; height: 10px; z-index: 6; pointer-events: none; opacity: 0; transition: opacity 0.4s; }
 .fleche path { fill: none; stroke: #b9c3dc; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .fleche.visible { opacity: 1; }
 #vers-haut { top: 46px;}
 #vers-bas { bottom: 6px; }
-/* same arrows in the panel for the indicators, stick to top/bottom of visible part */
-#panneau .fleche { position: sticky; left: auto; align-self: center; flex: none; background: #fff; padding: 2px 8px; box-sizing: content-box; border-radius: 3px; } /* small white patch, never on a curve */
+#panneau .fleche { position: sticky; left: auto; align-self: center; flex: none; background: #fff; padding: 2px 8px; box-sizing: content-box; border-radius: 3px; }
 #panneau-haut { top: 0; margin-bottom: -14px; }
 #panneau-bas { bottom: 0; margin-top: -14px; }
 #matrice .bulle { pointer-events: none; }
 #matrice .bulle div { color: #222; white-space: pre-line; line-height: 1.2em; }
-/* buttons a bit smaller, they were taking too much room */
 input[type=button] { font-size: 12px; padding: 1px 7px; }
-/* room for 2 digits, else going from 9 to 10 pushes the slider right and the thumb jumps under the mouse */
 #nb-proches { display: inline-block; min-width: 2ch; }

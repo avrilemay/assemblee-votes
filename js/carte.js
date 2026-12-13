@@ -1,8 +1,4 @@
-// entry map: mainland France (zoomable) + a strip for overseas depts
-// map take the size of its box in the page, redrawn when window changes
-// two views : the map, and the cartogram w/ one square per seat (577), all same size bc each seat = one vote
-// colour: deputy's group in both views (d.couleur)
-// on.survol(id) + on.clic(id, element) get called by the map
+// map + cartogram
 
 const NOMS_COURTS = {"971": "Guadeloupe", "972": "Martinique", "973": "French Guiana", "974": "Réunion", "975": "St Pierre and M.", "976": "Mayotte",
                      "977": "St Barth. & St M.", "986": "Wallis and Futuna", "987": "Polynesia", "988": "New Caledonia", "099": "French abroad"};
@@ -12,11 +8,11 @@ function creerCarte(d, on) {
   const metro = d.contours.features.filter(f => f.properties.mainland);
   const proj = d3.geoConicConformal().parallels([44, 49]).rotate([-3, 0]);
   const path = d3.geoPath(proj);
-  const elements = new Map();  // district_id -> clickable svg element on the map
-  let W, H, carto = false; //carto = squares view
-  let noms;  // overseas names in cartogram
+  const elements = new Map();
+  let W, H, carto = false;
+  let noms;
 
-  // hatching for vacant seats
+  // vacant seats hatchd
   svg.append("defs").append("pattern").attr("id", "hachures").attr("patternUnits", "userSpaceOnUse").attr("width", 4).attr("height", 4)
     .attr("patternTransform", "rotate(45)").call(p => { p.append("rect").attr("width", 4).attr("height", 4).attr("fill", "#fff");
                                                          p.append("line").attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", 4).attr("stroke", "#888").attr("stroke-width", 1.5); });
@@ -27,7 +23,7 @@ function creerCarte(d, on) {
   const lignes = deps.selectAll("path").data(d.departements.features.filter(f => !f.properties.code.startsWith("97"))).join("path")
     .attr("class", "departement");
 
-  // cartogram: one square per seat
+  // cartogram squares
   const gCarto = g.append("g").attr("class", "cartogramme").attr("display", "none");
   const gNoms = gCarto.append("g");
   const sieges = d.ids.map(id => ({id, dep: id.split("-")[0], f: metro.find(f => f.properties.district_id === id)}));
@@ -36,9 +32,9 @@ function creerCarte(d, on) {
   const carres = gCarto.append("g").selectAll("rect").data(sieges).join("rect").attr("class", "circo carre")
     .each(function (s) { carresParId.set(s.id, this); });
   const villes = svg.append("g").attr("class", "villes");
-  let choisie = null;  // clicked constituency : its 2 biggest towns in bold
+  let choisie = null;
 
-  // inset top left: Paris + inner suburbs at bigger scale, hidden when zooming
+  // paris inset
   const PETITE_COURONNE = /^(75|92|93|94)-/;
   const proche = metro.filter(f => PETITE_COURONNE.test(f.properties.district_id));
   const encart = svg.append("g").attr("class", "encart");
@@ -47,7 +43,7 @@ function creerCarte(d, on) {
   const enfants = encart.append("g").selectAll("path").data(proche).join("path").attr("class", "circo").attr("d", d3.geoPath(pe));
   encart.append("text").attr("x", 14).attr("y", 170).text("Paris and inner suburbs");
 
-  // strip: overseas depts, constituencies w/o outline found by name
+  // overseas strip
   const bande = d3.select("#bande");
   bande.append("text").attr("x", 8).attr("y", 16).text("Overseas");
   d3.groups(d.contours.features.filter(f => !f.properties.mainland), f => f.properties.department).forEach(([nom, fs], i) => {
@@ -60,7 +56,7 @@ function creerCarte(d, on) {
   });
 
   const idDe = el => { const v = d3.select(el).datum(); return v.id || v.properties.district_id; };
-  const tous = [...elements.values(), ...enfants.nodes(), ...carresParId.values()];  // map, strip, inset + cartogram
+  const tous = [...elements.values(), ...enfants.nodes(), ...carresParId.values()];
   for (const el of tous) {
     d3.select(el).attr("fill", d.couleur(idDe(el))).classed("vacant", d.vacant(idDe(el)))
       .on("mouseover", () => on.survol(idDe(el)))
@@ -68,12 +64,12 @@ function creerCarte(d, on) {
       .on("click", () => on.clic(idDe(el), el));
   }
 
-  // square postions: mainland around centroids, overseas + abroad around it, on the side where they are
-  const cote = s => 2 * 0.886 * s.k * Math.sqrt(popMoyenne); // size of avg square, same for all
+  // square postions
+  const cote = s => 2 * 0.886 * s.k * Math.sqrt(popMoyenne);
   const AUTOUR = {"099": [0, 0.02, 4], "975": [0, 0.22], "971": [0, 0.30], "977": [1, 0.30], "972": [0, 0.39], "973": [1, 0.39],
-                  "987": [0, 0.52], "988": [1, 0.52], "986": [0, 0.60], "974": [-1, 0.70, 3], "976": [-1, 0.83]};  // column (-1 : right side), height
+                  "987": [0, 0.52], "988": [1, 0.52], "986": [0, 0.60], "974": [-1, 0.70, 3], "976": [-1, 0.83]};
   function placerCarres() {
-    const cadre = [[130, 70], [W - 80, H - 20]];  // 70 px on top so squares dont touch the edge
+    const cadre = [[130, 70], [W - 80, H - 20]];
     const pc = d3.geoConicConformal().parallels([44, 49]).rotate([-3, 0]).fitExtent(cadre, {type: "FeatureCollection", features: metro});
     const k = 6.6 * Math.min(W - 210, H - 40) / 560 / Math.sqrt(popMoyenne);
     sieges.forEach(s => s.k = k);
@@ -92,13 +88,11 @@ function creerCarte(d, on) {
     poser(carres);
   }
 
-  // put squares (selection or transition) + overseas names in place
   function poser(sel) {
     sel.attr("x", s => s.x - cote(s) / 2).attr("y", s => s.y - cote(s) / 2).attr("width", cote).attr("height", cote);
     gNoms.selectAll("text").data(noms).join("text").attr("x", n => n.x).attr("y", n => n.y).text(n => n.t);
   }
 
-  // city -> constituency (to put its name near the square), only looked up once
   const circoDe = new Map();
   const circoDeVille = v => {
     const cle = v.name + v.department;
@@ -109,7 +103,7 @@ function creerCarte(d, on) {
     return circoDe.get(cle);
   };
 
-  // cities: 15 max,most populated in view. label too close to another one -> skipped
+  // city names
   function placerVilles(t) {
     const seuil = Math.max(20000, 200000 / t.k), boites = [], gardees = [], serrees = [];
     const siennes = choisie ? (d.villesCirco[choisie] || []).slice(0, 2) : [];
@@ -118,8 +112,8 @@ function creerCarte(d, on) {
       if (carto) { const s = sieges.find(s => s.id === choisie); p = [s.x, s.y]; }
       if (!carto || !gardees.length) {
         const [px, py] = t.apply(p), court = carto ? siennes.map(v => v[0]).join(", ") : nom;
-        const b = [px - 4, py - 18, px + 8 + court.length * 7.5, py + 4]; // only the bold name, 13px ~7.5px a letter
-        if (serrees.some(a => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3])) continue;   //2nd name on top of the 1st -> skiped, comes back when zooming
+        const b = [px - 4, py - 18, px + 8 + court.length * 7.5, py + 4];
+        if (serrees.some(a => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3])) continue;
         serrees.push(b);
         boites.push([px - 20, py - 25, px + 25 + court.length * 7.5, py + 15]);
         gardees.push({name: court.replace(/ arrondissement/g, ""), department: "choisie", px, py, sienne: true});
@@ -132,7 +126,7 @@ function creerCarte(d, on) {
       if (carto) { const s = circoDeVille(v); if (!s) continue; p = [s.x, s.y]; }
       const [px, py] = t.apply(p);
       if (px < 0 || px > W || py < 0 || py > H) continue;
-      const b = [px - 20, py - 25, px + 25 + v.name.length * (v.population >= 150000 ? 6.6 : 5.6), py + 15]; // name + margin
+      const b = [px - 20, py - 25, px + 25 + v.name.length * (v.population >= 150000 ? 6.6 : 5.6), py + 15];
       if (boites.some(a => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3])) continue;
       boites.push(b);
       gardees.push({...v, px, py});
@@ -150,7 +144,7 @@ function creerCarte(d, on) {
     .on("zoom", e => {
       g.attr("transform", e.transform);
       deps.attr("opacity", Math.max(0, Math.min(1, (8 - e.transform.k) / 3)));
-      encart.attr("display", carto || e.transform.k > 3 ? "none" : null);  // up close IGN borders dont line up exactly w/ the consituencies anymore
+      encart.attr("display", carto || e.transform.k > 3 ? "none" : null);
       placerVilles(e.transform);
     });
   svg.call(zoom);
@@ -158,31 +152,30 @@ function creerCarte(d, on) {
   function dimensionner() {
     const r = svg.node().getBoundingClientRect();
     if (r.width === W && r.height === H) return;
-    const t = d3.zoomTransform(svg.node()), centre = W && !carto && proj.invert(t.invert([W / 2, H / 2]));  // point at centre of view
+    const t = d3.zoomTransform(svg.node()), centre = W && !carto && proj.invert(t.invert([W / 2, H / 2]));
     W = r.width; H = r.height;
     svg.attr("viewBox", [0, 0, W, H]);
     bande.attr("viewBox", [0, 0, bande.node().getBoundingClientRect().width, 106]);
-    proj.fitExtent([[200, 20], [W - 20, H - 20]], {type: "FeatureCollection", features: metro});  //room on the left for the inset
+    proj.fitExtent([[200, 20], [W - 20, H - 20]], {type: "FeatureCollection", features: metro});
     circos.attr("d", path);
     lignes.attr("d", path);
     placerCarres();
     zoom.extent([[0, 0], [W, H]]).translateExtent([[0, 0], [W, H]]);
     if (!centre) return svg.call(zoom.transform, carto ? t : d3.zoomIdentity);
-    const [x, y] = proj(centre);  // same zoom, same point in the middle
+    const [x, y] = proj(centre);
     svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(t.k).translate(-x, -y));
   }
   dimensionner();
   new ResizeObserver(dimensionner).observe(svg.node());
 
-  // switching view: back to all France, then outlines fade out + each square
-  // starts from center of its constituency (or goes back to it), direct = no anim, for landing view
+  // switch view
   async function montrer(v, direct = false) {
     if ((v !== "carte") === carto) return;
     carto = v !== "carte";
     const D = d.fige || direct ? 0 : 1500;
-    bande.style("display", carto ? "none" : null);  // overseas already in cartogram
+    bande.style("display", carto ? "none" : null);
     encart.attr("display", carto ? "none" : null);
-    dimensionner(); // w/o the strip the map gets its height
+    dimensionner();
     await svg.transition().duration(D && 400).call(zoom.transform, d3.zoomIdentity).end().catch(() => {});
     const depart = s => s.f ? path.centroid(s.f) : [s.x, s.y];
     const t = carres.transition().duration(D).ease(d3.easeExpInOut);
@@ -198,7 +191,6 @@ function creerCarte(d, on) {
       gNoms.attr("opacity", 0);
       t.attr("transform", s => { const [x, y] = depart(s); return `translate(${x - s.x},${y - s.y}) translate(${s.x},${s.y}) scale(0.01) translate(${-s.x},${-s.y})`; })
         .on("end", (s, i) => { if (i === sieges.length - 1) gCarto.attr("display", "none"); });
-      // at the end remove opacity set on each outline, else it hides the fading when hovering the bars
       circos.transition().duration(D).style("opacity", 1).on("end", function () { d3.select(this).style("opacity", null); });
       deps.transition().delay(D / 2).duration(D / 2).style("opacity", 1);
     }
@@ -216,15 +208,15 @@ function creerCarte(d, on) {
       for (const m of [elements, carresParId]) if (m.get(id)) d3.select(m.get(id)).raise();
       enfants.filter(f => f.properties.district_id === id).raise();
     },
-    surligner(garde) {  // garde(id) true: constituency stays visble, null: everything comes back
+    surligner(garde) {
       for (const el of tous) d3.select(el).classed("efface", garde ? !garde(idDe(el)) : false).classed("garde", garde ? garde(idDe(el)) : false);
     },
-    cadrer(id) {  //zoom on constituency (map) or its square (cartogram), returns a promise
+    cadrer(id) {
       let x0, y0, x1, y1, kmax = 60;
       if (carto) {
         const s = sieges.find(s => s.id === id);
         if (!s) return Promise.resolve();
-        [x0, y0, x1, y1] = [s.x - 40, s.y - 40, s.x + 40, s.y + 40]; kmax = 3;  // square + its neigbours
+        [x0, y0, x1, y1] = [s.x - 40, s.y - 40, s.x + 40, s.y + 40]; kmax = 3;
       } else {
         const f = metro.find(f => f.properties.district_id === id);
         if (!f) return Promise.resolve();
@@ -235,7 +227,7 @@ function creerCarte(d, on) {
       return svg.transition().duration(duree()).call(zoom.transform, t).end().catch(() => {});
     },
     zoomer: k => svg.transition().duration(duree() / 2).call(zoom.scaleBy, k),
-    voir(lon, lat, k) {  // testing: center map on a point
+    voir(lon, lat, k) {
       const [x, y] = proj([lon, lat]);
       svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(k).translate(-x, -y));
     },

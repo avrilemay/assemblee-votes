@@ -1,0 +1,650 @@
+deputy_id,first_name,last_name,sex,birth_year,profession,district_id,department,region,group,bloc,seat_number,active
+PA1008,Alain,David,M,1949,Cadres et professions intellectuelles supérieures,33-04,Gironde,Nouvelle-Aquitaine,SOC,left,410,1
+PA1327,Nicolas,Forissier,M,1961,"Artisans, commerçants, chefs d'entreprises",36-02,Indre,Centre-Val de Loire,DR,right,,0
+PA1567,Jérôme,Guedj,M,1972,Cadres et professions intellectuelles supérieures,91-06,Essonne,Ile-de-France,SOC,left,417,1
+PA1592,David,Habib,M,1961,Cadres et professions intellectuelles supérieures,64-03,Pyrénées-Atlantiques,Nouvelle-Aquitaine,LIOT,other,455,1
+PA1630,Michel,Herbillon,M,1951,Cadres et professions intellectuelles supérieures,94-08,Val-de-Marne,Ile-de-France,DR,right,175,1
+PA1654,François,Hollande,M,1954,Cadres et professions intellectuelles supérieures,19-01,Corrèze,Nouvelle-Aquitaine,SOC,left,424,1
+PA227089,Valérie,Létard,F,1962,Cadres et professions intellectuelles supérieures,59-21,Nord,Hauts-de-France,LIOT,other,395,1
+PA266793,Jean-Yves,Bony,M,1955,Agriculteurs exploitants,15-02,Cantal,Auvergne-Rhône-Alpes,DR,right,163,1
+PA266797,Philippe,Gosselin,M,1966,Cadres et professions intellectuelles supérieures,50-01,Manche,Normandie,DR,right,169,1
+PA266808,Vincent,Rolland,M,1970,Cadres et professions intellectuelles supérieures,73-02,Savoie,Auvergne-Rhône-Alpes,DR,right,201,1
+PA267042,Yannick,Favennec-Bécot,M,1958,Cadres et professions intellectuelles supérieures,53-03,Mayenne,Pays de la Loire,LIOT,other,454,1
+PA267200,Sébastien,Huyghe,M,1969,Cadres et professions intellectuelles supérieures,59-05,Nord,Hauts-de-France,EPR,centre,277,1
+PA267285,Laurent,Wauquiez,M,1975,Cadres et professions intellectuelles supérieures,43-01,Haute-Loire,Auvergne-Rhône-Alpes,DR,right,178,1
+PA267306,André,Chassaigne,M,1950,Cadres et professions intellectuelles supérieures,63-05,Puy-de-Dôme,Auvergne-Rhône-Alpes,GDR,left,,0
+PA267318,Jean-Carles,Grelier,M,1966,Cadres et professions intellectuelles supérieures,72-05,Sarthe,Pays de la Loire,DEM,centre,347,1
+PA267561,Brigitte,Barèges,F,1953,Cadres et professions intellectuelles supérieures,82-01,Tarn-et-Garonne,Occitanie,UDR,rn,,0
+PA267763,Jean-Pierre,Bataille,M,1963,Cadres et professions intellectuelles supérieures,59-15,Nord,Hauts-de-France,LIOT,other,479,1
+PA267780,Agnès,Firmin Le Bodo,F,1968,Cadres et professions intellectuelles supérieures,76-07,Seine-Maritime,Normandie,HOR,centre,234,1
+PA267794,Michèle,Tabarot,F,1962,"Artisans, commerçants, chefs d'entreprises",06-09,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,DR,right,179,1
+PA2940,Dominique,Voynet,F,1958,Cadres et professions intellectuelles supérieures,25-02,Doubs,Bourgogne-Franche-Comté,ECOS,left,495,1
+PA2952,Jean-Luc,Warsmann,M,1965,Cadres et professions intellectuelles supérieures,08-03,Ardennes,Grand Est,LIOT,other,481,1
+PA2960,Éric,Woerth,M,1956,Cadres et professions intellectuelles supérieures,60-04,Oise,Hauts-de-France,EPR,centre,,0
+PA309643,Véronique,Besse,F,1963,Cadres et professions intellectuelles supérieures,85-04,Vendée,Pays de la Loire,NI,other,111,1
+PA330008,Xavier,Breton,M,1962,Cadres et professions intellectuelles supérieures,01-01,Ain,Auvergne-Rhône-Alpes,DR,right,171,1
+PA330240,Éric,Ciotti,M,1965,Sans profession déclarée,06-01,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,UDR,rn,099,1
+PA330909,Vincent,Descoeur,M,1962,Cadres et professions intellectuelles supérieures,15-01,Cantal,Auvergne-Rhône-Alpes,DR,right,170,1
+PA331582,Philippe,Vigier,M,1958,Cadres et professions intellectuelles supérieures,28-04,Eure-et-Loir,Centre-Val de Loire,DEM,centre,337,1
+PA331973,Pascale,Got,F,1961,Cadres et professions intellectuelles supérieures,33-05,Gironde,Nouvelle-Aquitaine,SOC,left,441,1
+PA332228,Thierry,Benoit,M,1966,Cadres et professions intellectuelles supérieures,35-06,Ille-et-Vilaine,Bretagne,HOR,centre,223,1
+PA332523,Marie-Christine,Dalloz,F,1958,Sans profession déclarée,39-02,Jura,Bourgogne-Franche-Comté,DR,right,168,1
+PA333285,Guillaume,Garot,M,1966,Cadres et professions intellectuelles supérieures,53-01,Mayenne,Pays de la Loire,SOC,left,434,1
+PA335054,Marietta,Karamanli,F,1964,Cadres et professions intellectuelles supérieures,72-02,Sarthe,Pays de la Loire,SOC,left,411,1
+PA335612,Jean-Paul,Lecoq,M,1958,Professions intermédiaires,76-08,Seine-Maritime,Normandie,GDR,left,586,1
+PA335758,Franck,Riester,M,1974,"Artisans, commerçants, chefs d'entreprises",77-05,Seine-et-Marne,Ile-de-France,EPR,centre,,0
+PA335999,Delphine,Batho,F,1973,Cadres et professions intellectuelles supérieures,79-02,Deux-Sèvres,Nouvelle-Aquitaine,ECOS,left,504,1
+PA340343,Hervé,Saulignac,M,1970,Cadres et professions intellectuelles supérieures,07-01,Ardèche,Auvergne-Rhône-Alpes,SOC,left,412,1
+PA341981,Marie,Récalde,F,1965,Cadres et professions intellectuelles supérieures,33-06,Gironde,Nouvelle-Aquitaine,SOC,left,438,1
+PA342196,Claudia,Rouaux,F,1963,Cadres et professions intellectuelles supérieures,35-03,Ille-et-Vilaine,Bretagne,SOC,left,431,1
+PA342240,Jean-Luc,Bourgeaux,M,1963,Sans profession déclarée,35-07,Ille-et-Vilaine,Bretagne,DR,right,192,1
+PA342384,Élisa,Martin,F,1972,Cadres et professions intellectuelles supérieures,38-03,Isère,Auvergne-Rhône-Alpes,LFI-NFP,left,599,1
+PA342415,Marie-Noëlle,Battistel,F,1956,Cadres et professions intellectuelles supérieures,38-04,Isère,Auvergne-Rhône-Alpes,SOC,left,442,1
+PA345722,Constance,Le Grip,F,1960,Cadres et professions intellectuelles supérieures,92-06,Hauts-de-Seine,Ile-de-France,EPR,centre,258,1
+PA346782,Philippe,Juvin,M,1964,Cadres et professions intellectuelles supérieures,92-03,Hauts-de-Seine,Ile-de-France,DR,right,172,1
+PA368,Michel,Barnier,M,1951,Cadres et professions intellectuelles supérieures,75-02,Paris,Ile-de-France,DR,right,180,1
+PA408578,Jean-Didier,Berger,M,1980,Cadres et professions intellectuelles supérieures,92-12,Hauts-de-Seine,Ile-de-France,DR,right,,0
+PA569,Philippe,Bonnecarrère,M,1955,Cadres et professions intellectuelles supérieures,81-01,Tarn,Occitanie,NI,other,392,1
+PA588884,Clémentine,Autain,F,1973,Cadres et professions intellectuelles supérieures,93-11,Seine-Saint-Denis,Ile-de-France,ECOS,left,510,1
+PA605694,Olivier,Falorni,M,1972,Cadres et professions intellectuelles supérieures,17-01,Charente-Maritime,Nouvelle-Aquitaine,DEM,centre,,0
+PA605745,Nicolas,Sansu,M,1968,Cadres et professions intellectuelles supérieures,18-02,Cher,Centre-Val de Loire,GDR,left,592,1
+PA605782,Laurent,Marcangeli,M,1980,Cadres et professions intellectuelles supérieures,2A-01,Corse-du-Sud,Corse,HOR,centre,222,1
+PA605991,Annie,Genevard,F,1956,Cadres et professions intellectuelles supérieures,25-05,Doubs,Bourgogne-Franche-Comté,DR,right,,0
+PA606098,Olivier,Marleix,M,1971,Cadres et professions intellectuelles supérieures,28-02,Eure-et-Loir,Centre-Val de Loire,DR,right,,0
+PA606507,Florent,Boudié,M,1973,Cadres et professions intellectuelles supérieures,33-10,Gironde,Nouvelle-Aquitaine,EPR,centre,,0
+PA606545,Jean-Louis,Roumégas,M,1962,Professions intermédiaires,34-01,Hérault,Occitanie,ECOS,left,513,1
+PA606573,Fanny,Dombre Coste,F,1956,"Artisans, commerçants, chefs d'entreprises",34-03,Hérault,Occitanie,SOC,left,447,1
+PA606793,Laurent,Baumel,M,1965,Cadres et professions intellectuelles supérieures,37-04,Indre-et-Loire,Centre-Val de Loire,SOC,left,451,1
+PA607090,Jean-Pierre,Vigier,M,1969,Cadres et professions intellectuelles supérieures,43-02,Haute-Loire,Auvergne-Rhône-Alpes,DR,right,188,1
+PA607193,Sophie,Errante,F,1971,"Artisans, commerçants, chefs d'entreprises",44-10,Loire-Atlantique,Pays de la Loire,NI,other,401,1
+PA607395,Stéphane,Travert,M,1969,Cadres et professions intellectuelles supérieures,50-03,Manche,Normandie,EPR,centre,300,1
+PA607553,Dominique,Potier,M,1964,Agriculteurs exploitants,54-05,Meurthe-et-Moselle,Grand Est,SOC,left,413,1
+PA607619,Paul,Molac,M,1962,Cadres et professions intellectuelles supérieures,56-04,Morbihan,Bretagne,LIOT,other,464,1
+PA607846,Gérald,Darmanin,M,1982,Cadres et professions intellectuelles supérieures,59-10,Nord,Hauts-de-France,EPR,centre,,0
+PA608016,Véronique,Louwagie,F,1961,Cadres et professions intellectuelles supérieures,61-02,Orne,Normandie,DR,right,,0
+PA608172,Christine,Pirès Beaune,F,1964,Cadres et professions intellectuelles supérieures,63-02,Puy-de-Dôme,Auvergne-Rhône-Alpes,SOC,left,426,1
+PA608264,Colette,Capdevielle,F,1958,Cadres et professions intellectuelles supérieures,64-05,Pyrénées-Atlantiques,Nouvelle-Aquitaine,SOC,left,475,1
+PA608416,Patrick,Hetzel,M,1964,Cadres et professions intellectuelles supérieures,67-07,Bas-Rhin,Grand Est,DR,right,164,1
+PA608826,Virginie,Duby-Muller,F,1979,Cadres et professions intellectuelles supérieures,74-04,Haute-Savoie,Auvergne-Rhône-Alpes,DR,right,185,1
+PA609332,Olivier,Faure,M,1968,Cadres et professions intellectuelles supérieures,77-11,Seine-et-Marne,Ile-de-France,SOC,left,421,1
+PA610002,Eva,Sas,F,1970,Cadres et professions intellectuelles supérieures,75-08,Paris,Ile-de-France,ECOS,left,512,1
+PA610654,Jean-Philippe,Nilor,M,1965,Cadres et professions intellectuelles supérieures,972-04,Martinique,Martinique,LFI-NFP,left,632,1
+PA610968,Pouria,Amirshahi,M,1972,Cadres et professions intellectuelles supérieures,75-05,Paris,Ile-de-France,ECOS,left,516,1
+PA642695,Éric,Bothorel,M,1966,Cadres et professions intellectuelles supérieures,22-05,Côtes-d'Armor,Bretagne,EPR,centre,286,1
+PA642725,Eric,Liégeon,M,1961,Agriculteurs exploitants,25-05,Doubs,Bourgogne-Franche-Comté,DR,right,205,1
+PA642734,Éric,Gérard,M,1962,Cadres et professions intellectuelles supérieures,28-03,Eure-et-Loir,Centre-Val de Loire,LIOT,other,480,1
+PA642764,Joël,Aviragnet,M,1956,Cadres et professions intellectuelles supérieures,31-08,Haute-Garonne,Occitanie,SOC,left,428,1
+PA642847,Thibault,Bazin,M,1984,Cadres et professions intellectuelles supérieures,54-04,Meurthe-et-Moselle,Grand Est,DR,right,165,1
+PA642868,Paul,Christophe,M,1971,Cadres et professions intellectuelles supérieures,59-14,Nord,Hauts-de-France,HOR,centre,,0
+PA642935,Olivier,Becht,M,1976,Cadres et professions intellectuelles supérieures,68-05,Haut-Rhin,Grand Est,EPR,centre,367,1
+PA642988,Hervé,de Lépinau,M,1969,Cadres et professions intellectuelles supérieures,84-03,Vaucluse,Provence-Alpes-Côte d'Azur,RN,rn,095,1
+PA643089,Jean-Louis,Thiériot,M,1969,Cadres et professions intellectuelles supérieures,77-03,Seine-et-Marne,Ile-de-France,DR,right,186,1
+PA643104,Christelle,Minard,F,1970,Agriculteurs exploitants,28-02,Eure-et-Loir,Centre-Val de Loire,DR,right,182,1
+PA643143,Christian,Baptiste,M,1962,Cadres et professions intellectuelles supérieures,971-02,Guadeloupe,Guadeloupe,SOC,left,440,1
+PA643157,Philippe,Naillet,M,1960,Cadres et professions intellectuelles supérieures,974-01,Réunion,Réunion,SOC,left,429,1
+PA643175,Stella,Dupont,F,1973,Cadres et professions intellectuelles supérieures,49-02,Maine-et-Loire,Pays de la Loire,NI,other,403,1
+PA643184,Brigitte,Klinkert,F,1956,Sans profession déclarée,68-01,Haut-Rhin,Grand Est,EPR,centre,366,1
+PA643192,Chantal,Jourdan,F,1958,Cadres et professions intellectuelles supérieures,61-01,Orne,Normandie,SOC,left,409,1
+PA677483,Stéphane,Mazars,M,1969,Cadres et professions intellectuelles supérieures,12-01,Aveyron,Occitanie,EPR,centre,,0
+PA687214,Sylvain,Berrios,M,1968,Cadres et professions intellectuelles supérieures,94-01,Val-de-Marne,Ile-de-France,HOR,centre,220,1
+PA695512,Guillaume,Lepers,M,1978,Cadres et professions intellectuelles supérieures,47-03,Lot-et-Garonne,Nouvelle-Aquitaine,DR,right,,0
+PA712014,Vincent,Ledoux,M,1966,Cadres et professions intellectuelles supérieures,59-10,Nord,Hauts-de-France,EPR,centre,308,1
+PA712015,Julien,Dive,M,1985,Cadres et professions intellectuelles supérieures,02-02,Aisne,Hauts-de-France,DR,right,193,1
+PA717161,Élisabeth,Borne,F,1961,Cadres et professions intellectuelles supérieures,14-06,Calvados,Normandie,EPR,centre,253,1
+PA717379,Sylvain,Maillard,M,1974,"Artisans, commerçants, chefs d'entreprises",75-01,Paris,Ile-de-France,EPR,centre,256,1
+PA718674,Olga,Givernet,F,1981,Cadres et professions intellectuelles supérieures,01-03,Ain,Auvergne-Rhône-Alpes,EPR,centre,301,1
+PA718784,Éric,Pauget,M,1970,Cadres et professions intellectuelles supérieures,06-07,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,DR,right,191,1
+PA718820,Pauline,Cestrières,F,1977,Agriculteurs exploitants,12-01,Aveyron,Occitanie,EPR,centre,386,1
+PA718838,Fabrice,Brun,M,1968,"Artisans, commerçants, chefs d'entreprises",07-03,Ardèche,Auvergne-Rhône-Alpes,DR,right,187,1
+PA718850,Pierre,Cordier,M,1972,Cadres et professions intellectuelles supérieures,08-02,Ardennes,Grand Est,DR,right,166,1
+PA718884,Valérie,Bazin-Malgras,F,1969,Cadres et professions intellectuelles supérieures,10-02,Aube,Grand Est,DR,right,,0
+PA719024,Christophe,Blanchet,M,1973,"Artisans, commerçants, chefs d'entreprises",14-04,Calvados,Normandie,DEM,centre,344,1
+PA719032,Bertrand,Bouyx,M,1970,Professions intermédiaires,14-05,Calvados,Normandie,HOR,centre,241,1
+PA719052,Loïc,Kervran,M,1984,Cadres et professions intellectuelles supérieures,18-03,Cher,Centre-Val de Loire,HOR,centre,,0
+PA719080,Sandra,Marsaud,F,1974,Cadres et professions intellectuelles supérieures,16-02,Charente,Nouvelle-Aquitaine,EPR,centre,287,1
+PA719118,François,Cormier-Bouligeon,M,1972,Cadres et professions intellectuelles supérieures,18-01,Cher,Centre-Val de Loire,EPR,centre,290,1
+PA719138,Michel,Castellani,M,1945,Cadres et professions intellectuelles supérieures,2B-01,Haute-Corse,Corse,LIOT,other,467,1
+PA719218,Hervé,Berville,M,1990,Cadres et professions intellectuelles supérieures,22-02,Côtes-d'Armor,Bretagne,EPR,centre,,0
+PA719272,Frédérique,Meunier,F,1960,Cadres et professions intellectuelles supérieures,19-02,Corrèze,Nouvelle-Aquitaine,DR,right,198,1
+PA719282,Xavier,Lacombe,M,1965,Cadres et professions intellectuelles supérieures,2A-01,Corse-du-Sud,Corse,HOR,centre,,0
+PA719286,Paul-André,Colombani,M,1967,Cadres et professions intellectuelles supérieures,2A-02,Corse-du-Sud,Corse,LIOT,other,468,1
+PA719338,Graziella,Melchior,F,1960,Cadres et professions intellectuelles supérieures,29-05,Finistère,Bretagne,EPR,centre,387,1
+PA719372,Guillaume,Kasbarian,M,1987,Cadres et professions intellectuelles supérieures,28-01,Eure-et-Loir,Centre-Val de Loire,EPR,centre,266,1
+PA719388,Annaïg,Le Meur,F,1973,"Artisans, commerçants, chefs d'entreprises",29-01,Finistère,Bretagne,EPR,centre,254,1
+PA719404,Didier,Le Gac,M,1965,Professions intermédiaires,29-03,Finistère,Bretagne,EPR,centre,288,1
+PA719412,Sandrine,Le Feur,F,1991,Agriculteurs exploitants,29-04,Finistère,Bretagne,EPR,centre,269,1
+PA719436,Nicolas,Meizonnet,M,1983,Cadres et professions intellectuelles supérieures,30-02,Gard,Occitanie,RN,rn,020,1
+PA719472,Jean-René,Cazeneuve,M,1958,Cadres et professions intellectuelles supérieures,32-01,Gers,Occitanie,EPR,centre,251,1
+PA719512,Corinne,Vignon,F,1963,Cadres et professions intellectuelles supérieures,31-03,Haute-Garonne,Occitanie,EPR,centre,327,1
+PA719528,Jean-François,Portarrieu,M,1965,Cadres et professions intellectuelles supérieures,31-05,Haute-Garonne,Occitanie,HOR,centre,237,1
+PA719550,Liliana,Tanguy,F,1967,Cadres et professions intellectuelles supérieures,29-07,Finistère,Bretagne,EPR,centre,265,1
+PA719558,Erwan,Balanant,M,1971,Cadres et professions intellectuelles supérieures,29-08,Finistère,Bretagne,DEM,centre,333,1
+PA719578,Loïc,Prud'homme,M,1969,Professions intermédiaires,33-03,Gironde,Nouvelle-Aquitaine,LFI-NFP,left,626,1
+PA719632,Sophie,Panonacle,F,1968,Sans profession déclarée,33-08,Gironde,Nouvelle-Aquitaine,EPR,centre,378,1
+PA719640,Sophie,Mette,F,1959,Sans profession déclarée,33-09,Gironde,Nouvelle-Aquitaine,DEM,centre,331,1
+PA719736,Camille,Galliard-Minier,F,1975,Cadres et professions intellectuelles supérieures,38-01,Isère,Auvergne-Rhône-Alpes,EPR,centre,,0
+PA719756,Christine,Le Nabour,F,1964,Employés,35-05,Ille-et-Vilaine,Bretagne,HOR,centre,321,1
+PA719778,François,Jolivet,M,1966,Cadres et professions intellectuelles supérieures,36-01,Indre,Centre-Val de Loire,HOR,centre,233,1
+PA719798,Daniel,Labaronne,M,1955,Cadres et professions intellectuelles supérieures,37-02,Indre-et-Loire,Centre-Val de Loire,EPR,centre,262,1
+PA719822,Sabine,Thillaye,F,1959,"Artisans, commerçants, chefs d'entreprises",37-05,Indre-et-Loire,Centre-Val de Loire,DEM,centre,334,1
+PA719890,Danielle,Brulebois,F,1947,Sans profession déclarée,39-01,Jura,Bourgogne-Franche-Comté,EPR,centre,257,1
+PA719914,Geneviève,Darrieussecq,F,1956,Cadres et professions intellectuelles supérieures,40-01,Landes,Nouvelle-Aquitaine,DEM,centre,350,1
+PA719918,Fabien,Lainé,M,1976,Cadres et professions intellectuelles supérieures,40-01,Landes,Nouvelle-Aquitaine,DEM,centre,,0
+PA719922,Lionel,Causse,M,1971,Cadres et professions intellectuelles supérieures,40-02,Landes,Nouvelle-Aquitaine,EPR,centre,305,1
+PA719930,Boris,Vallaud,M,1975,Cadres et professions intellectuelles supérieures,40-03,Landes,Nouvelle-Aquitaine,SOC,left,427,1
+PA719938,Marc,Fesneau,M,1971,Cadres et professions intellectuelles supérieures,41-01,Loir-et-Cher,Centre-Val de Loire,DEM,centre,342,1
+PA719968,Sylvie,Bonnet,F,1969,Cadres et professions intellectuelles supérieures,42-04,Loire,Auvergne-Rhône-Alpes,DR,right,210,1
+PA720022,Michel,Lauzzana,M,1957,Cadres et professions intellectuelles supérieures,47-01,Lot-et-Garonne,Nouvelle-Aquitaine,EPR,centre,294,1
+PA720038,Sandrine,Josso,F,1975,Cadres et professions intellectuelles supérieures,44-07,Loire-Atlantique,Pays de la Loire,DEM,centre,346,1
+PA720066,Stéphanie,Rist,F,1973,Cadres et professions intellectuelles supérieures,45-01,Loiret,Centre-Val de Loire,EPR,centre,,0
+PA720092,Richard,Ramos,M,1968,Cadres et professions intellectuelles supérieures,45-06,Loiret,Centre-Val de Loire,DEM,centre,361,1
+PA720100,Aurélien,Pradié,M,1986,Cadres et professions intellectuelles supérieures,46-01,Lot,Occitanie,NI,other,404,1
+PA720138,Laetitia,Saint-Paul,F,1981,Cadres et professions intellectuelles supérieures,49-04,Maine-et-Loire,Pays de la Loire,HOR,centre,228,1
+PA720146,Denis,Masséglia,M,1981,Cadres et professions intellectuelles supérieures,49-05,Maine-et-Loire,Pays de la Loire,EPR,centre,376,1
+PA720154,Nicole,Dubré-Chirat,F,1951,Sans profession déclarée,49-06,Maine-et-Loire,Pays de la Loire,EPR,centre,314,1
+PA720162,Philippe,Bolo,M,1967,Cadres et professions intellectuelles supérieures,49-07,Maine-et-Loire,Pays de la Loire,DEM,centre,,0
+PA720190,Bertrand,Sorre,M,1965,Employés,50-02,Manche,Normandie,EPR,centre,291,1
+PA720230,Lise,Magnier,F,1984,Cadres et professions intellectuelles supérieures,51-04,Marne,Grand Est,HOR,centre,238,1
+PA720256,Géraldine,Bannier,F,1979,Cadres et professions intellectuelles supérieures,53-02,Mayenne,Pays de la Loire,DEM,centre,371,1
+PA720334,Jimmy,Pahun,M,1962,Professions intermédiaires,56-02,Morbihan,Bretagne,DEM,centre,373,1
+PA720342,Nicole,Le Peih,F,1959,Agriculteurs exploitants,56-03,Morbihan,Bretagne,EPR,centre,278,1
+PA720354,Jean-Michel,Jacques,M,1968,Professions intermédiaires,56-06,Morbihan,Bretagne,EPR,centre,263,1
+PA720362,Belkhir,Belhaddad,M,1969,"Artisans, commerçants, chefs d'entreprises",57-01,Moselle,Grand Est,SOC,left,471,1
+PA720370,Ludovic,Mendes,M,1987,Cadres et professions intellectuelles supérieures,57-02,Moselle,Grand Est,EPR,centre,398,1
+PA720386,Fabien,Di Filippo,M,1986,Sans profession déclarée,57-04,Moselle,Grand Est,DR,right,,0
+PA720390,Jérôme,End,M,1979,Cadres et professions intellectuelles supérieures,57-04,Moselle,Grand Est,DR,right,167,1
+PA720430,Ugo,Bernalicis,M,1989,Cadres et professions intellectuelles supérieures,59-02,Nord,Hauts-de-France,LFI-NFP,left,601,1
+PA720446,Brigitte,Liso,F,1959,"Artisans, commerçants, chefs d'entreprises",59-04,Nord,Hauts-de-France,EPR,centre,261,1
+PA720468,Sébastien,Chenu,M,1973,Cadres et professions intellectuelles supérieures,59-19,Nord,Hauts-de-France,RN,rn,027,1
+PA720480,Charlotte,Parmentier-Lecocq,F,1977,Cadres et professions intellectuelles supérieures,59-06,Nord,Hauts-de-France,HOR,centre,221,1
+PA720552,Isabelle,Rauch,F,1968,Cadres et professions intellectuelles supérieures,57-09,Moselle,Grand Est,HOR,centre,232,1
+PA720560,Perrine,Goulet,F,1978,Cadres et professions intellectuelles supérieures,58-01,Nièvre,Bourgogne-Franche-Comté,DEM,centre,338,1
+PA720614,Marine,Le Pen,F,1968,Cadres et professions intellectuelles supérieures,62-11,Pas-de-Calais,Hauts-de-France,RN,rn,036,1
+PA720644,Jérôme,Nury,M,1972,Cadres et professions intellectuelles supérieures,61-03,Orne,Normandie,DR,right,,0
+PA720668,Emmanuel,Blairy,M,1986,Professions intermédiaires,62-01,Pas-de-Calais,Hauts-de-France,RN,rn,060,1
+PA720720,Josy,Poueyto,F,1954,Sans profession déclarée,64-01,Pyrénées-Atlantiques,Nouvelle-Aquitaine,DEM,centre,330,1
+PA720728,Jean-Paul,Mattei,M,1954,Cadres et professions intellectuelles supérieures,64-02,Pyrénées-Atlantiques,Nouvelle-Aquitaine,DEM,centre,339,1
+PA720822,Bruno,Bilde,M,1976,Cadres et professions intellectuelles supérieures,62-12,Pas-de-Calais,Hauts-de-France,RN,rn,045,1
+PA720838,Soumya,Bourouaha,F,1964,Professions intermédiaires,93-04,Seine-Saint-Denis,Ile-de-France,GDR,left,589,1
+PA720846,Bastien,Lachaud,M,1980,Cadres et professions intellectuelles supérieures,93-06,Seine-Saint-Denis,Ile-de-France,LFI-NFP,left,614,1
+PA720892,Mathilde,Panot,F,1989,Cadres et professions intellectuelles supérieures,94-10,Val-de-Marne,Ile-de-France,LFI-NFP,left,623,1
+PA720908,Naïma,Moutchou,F,1980,Cadres et professions intellectuelles supérieures,95-04,Val-d'Oise,Ile-de-France,HOR,centre,,0
+PA720952,Aurélien,Taché,M,1984,Cadres et professions intellectuelles supérieures,95-10,Val-d'Oise,Ile-de-France,LFI-NFP,left,574,1
+PA720960,Olivier,Serva,M,1974,Cadres et professions intellectuelles supérieures,971-01,Guadeloupe,Guadeloupe,LIOT,other,469,1
+PA720976,Max,Mathiasin,M,1956,Cadres et professions intellectuelles supérieures,971-03,Guadeloupe,Guadeloupe,LIOT,other,483,1
+PA720992,Jiovanny,William,M,1985,Cadres et professions intellectuelles supérieures,972-01,Martinique,Martinique,SOC,left,448,1
+PA721004,Amélia,Lakrafi,F,1978,"Artisans, commerçants, chefs d'entreprises",099-10,Français établis hors de France,Français établis hors de France,EPR,centre,380,1
+PA721024,Anne,Genetet,F,1963,Cadres et professions intellectuelles supérieures,099-11,Français établis hors de France,Français établis hors de France,EPR,centre,255,1
+PA721062,Jean-Hugues,Ratenon,M,1967,Employés,974-05,Réunion,Réunion,LFI-NFP,left,615,1
+PA721110,Nicole,Sanquer,F,1972,Cadres et professions intellectuelles supérieures,987-02,Polynésie Française,Polynésie française,LIOT,other,482,1
+PA721134,Roland,Lescure,M,1966,Cadres et professions intellectuelles supérieures,099-01,Français établis hors de France,Français établis hors de France,EPR,centre,,0
+PA721158,Pieyre-Alexandre,Anglade,M,1986,Cadres et professions intellectuelles supérieures,099-04,Français établis hors de France,Français établis hors de France,EPR,centre,281,1
+PA721170,Stéphane,Vojetta,M,1974,"Artisans, commerçants, chefs d'entreprises",099-05,Français établis hors de France,Français établis hors de France,EPR,centre,,0
+PA721182,Frédéric,Petit,M,1961,Cadres et professions intellectuelles supérieures,099-07,Français établis hors de France,Français établis hors de France,DEM,centre,345,1
+PA721202,Éric,Coquerel,M,1958,Cadres et professions intellectuelles supérieures,93-01,Seine-Saint-Denis,Ile-de-France,LFI-NFP,left,549,1
+PA721210,Alexis,Corbière,M,1968,Cadres et professions intellectuelles supérieures,93-07,Seine-Saint-Denis,Ile-de-France,ECOS,left,497,1
+PA721234,Maud,Petit,F,1971,Cadres et professions intellectuelles supérieures,94-04,Val-de-Marne,Ile-de-France,DEM,centre,352,1
+PA721270,Stéphane,Peu,M,1962,Employés,93-02,Seine-Saint-Denis,Ile-de-France,GDR,left,583,1
+PA721296,Guillaume,Gouffier Valente,M,1986,Cadres et professions intellectuelles supérieures,94-06,Val-de-Marne,Ile-de-France,EPR,centre,313,1
+PA721314,Raphaël,Schellenberger,M,1990,Cadres et professions intellectuelles supérieures,68-04,Haut-Rhin,Grand Est,NI,other,405,1
+PA721336,Blandine,Brocard,F,1981,Employés,69-05,Rhône,Auvergne-Rhône-Alpes,DEM,centre,343,1
+PA721410,Émilie,Bonnivard,F,1980,Cadres et professions intellectuelles supérieures,73-03,Savoie,Auvergne-Rhône-Alpes,DR,right,174,1
+PA721426,Véronique,Riotton,F,1969,"Artisans, commerçants, chefs d'entreprises",74-01,Haute-Savoie,Auvergne-Rhône-Alpes,EPR,centre,302,1
+PA721442,Christelle,Petex,F,1980,Cadres et professions intellectuelles supérieures,74-03,Haute-Savoie,Auvergne-Rhône-Alpes,DR,right,,0
+PA721458,Xavier,Roseren,M,1970,"Artisans, commerçants, chefs d'entreprises",74-06,Haute-Savoie,Auvergne-Rhône-Alpes,HOR,centre,317,1
+PA721474,Stéphane,Viry,M,1969,Cadres et professions intellectuelles supérieures,88-01,Vosges,Grand Est,LIOT,other,406,1
+PA721486,Christophe,Naegelen,M,1983,"Artisans, commerçants, chefs d'entreprises",88-03,Vosges,Grand Est,LIOT,other,407,1
+PA721584,Jean,Terlier,M,1977,Cadres et professions intellectuelles supérieures,81-03,Tarn,Occitanie,EPR,centre,248,1
+PA721612,Carole,Guillerm,F,1987,Cadres et professions intellectuelles supérieures,92-12,Hauts-de-Seine,Ile-de-France,DEM,centre,370,1
+PA721632,Patricia,Lemoine,F,1961,Cadres et professions intellectuelles supérieures,77-05,Seine-et-Marne,Ile-de-France,EPR,centre,279,1
+PA721750,Céline,Calvez,F,1979,"Artisans, commerçants, chefs d'entreprises",92-05,Hauts-de-Seine,Ile-de-France,EPR,centre,374,1
+PA721764,Olivia,Grégoire,F,1978,Cadres et professions intellectuelles supérieures,75-12,Paris,Ile-de-France,EPR,centre,271,1
+PA721816,Ian,Boucard,M,1988,Cadres et professions intellectuelles supérieures,90-01,Territoire de Belfort,Bourgogne-Franche-Comté,DR,right,176,1
+PA721836,Jean-Noël,Barrot,M,1983,Cadres et professions intellectuelles supérieures,78-02,Yvelines,Ile-de-France,DEM,centre,,0
+PA721844,Béatrice,Piron,F,1965,"Artisans, commerçants, chefs d'entreprises",78-03,Yvelines,Ile-de-France,HOR,centre,236,1
+PA721852,Marie,Lebec,F,1990,Cadres et professions intellectuelles supérieures,78-04,Yvelines,Ile-de-France,EPR,centre,264,1
+PA721896,Elsa,Faucillon,F,1981,Employés,92-01,Hauts-de-Seine,Ile-de-France,GDR,left,593,1
+PA721908,Yaël,Braun-Pivet,F,1970,Cadres et professions intellectuelles supérieures,78-05,Yvelines,Ile-de-France,EPR,centre,391,1
+PA721916,Natalia,Pouzyreff,F,1961,Sans profession déclarée,78-06,Yvelines,Ile-de-France,EPR,centre,315,1
+PA721932,Marie-France,Lorho,F,1964,Professions intermédiaires,84-04,Vaucluse,Provence-Alpes-Côte d'Azur,RN,rn,147,1
+PA721960,Danièle,Obono,F,1980,Cadres et professions intellectuelles supérieures,75-17,Paris,Ile-de-France,LFI-NFP,left,600,1
+PA721984,Philippe,Latombe,M,1975,Cadres et professions intellectuelles supérieures,85-01,Vendée,Pays de la Loire,DEM,centre,359,1
+PA722000,Stéphane,Buchou,M,1974,Cadres et professions intellectuelles supérieures,85-03,Vendée,Pays de la Loire,EPR,centre,293,1
+PA722046,Aurore,Bergé,F,1986,Cadres et professions intellectuelles supérieures,78-10,Yvelines,Ile-de-France,EPR,centre,,0
+PA722070,Pierre,Henriet,M,1991,Professions intermédiaires,85-05,Vendée,Pays de la Loire,HOR,centre,215,1
+PA722102,Annie,Vidal,F,1956,Sans profession déclarée,76-02,Seine-Maritime,Normandie,EPR,centre,260,1
+PA722134,Jean-Marie,Fiévet,M,1964,Professions intermédiaires,79-03,Deux-Sèvres,Nouvelle-Aquitaine,EPR,centre,282,1
+PA722142,François,Ruffin,M,1975,Cadres et professions intellectuelles supérieures,80-01,Somme,Hauts-de-France,ECOS,left,505,1
+PA722150,Sacha,Houlié,M,1988,Cadres et professions intellectuelles supérieures,86-02,Vienne,Nouvelle-Aquitaine,SOC,left,486,1
+PA722162,Nicolas,Turquois,M,1972,Agriculteurs exploitants,86-04,Vienne,Nouvelle-Aquitaine,DEM,centre,354,1
+PA722190,Gabriel,Attal,M,1989,Cadres et professions intellectuelles supérieures,92-10,Hauts-de-Seine,Ile-de-France,EPR,centre,267,1
+PA722252,Marie-Pierre,Rixain,F,1977,Cadres et professions intellectuelles supérieures,91-04,Essonne,Ile-de-France,EPR,centre,296,1
+PA722284,Bruno,Fuchs,M,1959,"Artisans, commerçants, chefs d'entreprises",68-06,Haut-Rhin,Grand Est,DEM,centre,362,1
+PA722328,Eliane,Kremer,F,1956,Retraités,67-07,Bas-Rhin,Grand Est,DR,right,,0
+PA722336,Vincent,Thiébaut,M,1972,Cadres et professions intellectuelles supérieures,67-09,Bas-Rhin,Grand Est,HOR,centre,214,1
+PA722358,Thomas,Gassilloud,M,1981,"Artisans, commerçants, chefs d'entreprises",69-10,Rhône,Auvergne-Rhône-Alpes,EPR,centre,306,1
+PA722366,Jean-Luc,Fugit,M,1969,Cadres et professions intellectuelles supérieures,69-11,Rhône,Auvergne-Rhône-Alpes,EPR,centre,272,1
+PA722374,Cyrille,Isaac-Sibille,M,1958,Cadres et professions intellectuelles supérieures,69-12,Rhône,Auvergne-Rhône-Alpes,DEM,centre,353,1
+PA722382,Benjamin,Dirx,M,1979,"Artisans, commerçants, chefs d'entreprises",71-01,Saône-et-Loire,Bourgogne-Franche-Comté,EPR,centre,249,1
+PA722390,Josiane,Corneloup,F,1959,Cadres et professions intellectuelles supérieures,71-02,Saône-et-Loire,Bourgogne-Franche-Comté,DR,right,181,1
+PA736201,Sophie,Taillé-Polian,F,1974,Cadres et professions intellectuelles supérieures,94-11,Val-de-Marne,Ile-de-France,ECOS,left,494,1
+PA757225,Mikaele,Seo,M,1971,Professions intermédiaires,986-01,Wallis-et-Futuna,Wallis-et-Futuna,EPR,centre,400,1
+PA759832,Agnès,Pannier-Runacher,F,1974,"Artisans, commerçants, chefs d'entreprises",62-02,Pas-de-Calais,Hauts-de-France,EPR,centre,259,1
+PA774954,Anne-Laure,Blin,F,1983,Cadres et professions intellectuelles supérieures,49-03,Maine-et-Loire,Pays de la Loire,DR,right,183,1
+PA774958,Gérard,Leseul,M,1960,Cadres et professions intellectuelles supérieures,76-05,Seine-Maritime,Normandie,SOC,left,415,1
+PA774960,Isabelle,Santiago,F,1965,Cadres et professions intellectuelles supérieures,94-09,Val-de-Marne,Ile-de-France,SOC,left,414,1
+PA774962,Karine,Lebon,F,1985,Cadres et professions intellectuelles supérieures,974-02,Réunion,Réunion,GDR,left,576,1
+PA791812,Sophia,Chikirou,F,1979,"Artisans, commerçants, chefs d'entreprises",75-06,Paris,Ile-de-France,LFI-NFP,left,527,1
+PA791824,Sarah,Legrain,F,1985,Cadres et professions intellectuelles supérieures,75-16,Paris,Ile-de-France,LFI-NFP,left,602,1
+PA793094,Nicolas,Ray,M,1981,Cadres et professions intellectuelles supérieures,03-03,Allier,Auvergne-Rhône-Alpes,DR,right,189,1
+PA793102,Christian,Girard,M,1952,Cadres et professions intellectuelles supérieures,04-01,Alpes-de-Haute-Provence,Provence-Alpes-Côte d'Azur,RN,rn,153,1
+PA793122,Romain,Daubié,M,1980,Cadres et professions intellectuelles supérieures,01-02,Ain,Auvergne-Rhône-Alpes,DEM,centre,357,1
+PA793134,Jérôme,Buisson,M,1973,Cadres et professions intellectuelles supérieures,01-04,Ain,Auvergne-Rhône-Alpes,RN,rn,132,1
+PA793146,Nicolas,Dragon,M,1977,Cadres et professions intellectuelles supérieures,02-01,Aisne,Hauts-de-France,RN,rn,120,1
+PA793158,José,Beaurain,M,1971,"Artisans, commerçants, chefs d'entreprises",02-04,Aisne,Hauts-de-France,RN,rn,075,1
+PA793166,Jocelyn,Dessigny,M,1981,Cadres et professions intellectuelles supérieures,02-05,Aisne,Hauts-de-France,RN,rn,011,1
+PA793174,Yannick,Monnet,M,1975,Cadres et professions intellectuelles supérieures,03-01,Allier,Auvergne-Rhône-Alpes,GDR,left,588,1
+PA793182,Jorys,Bovet,M,1993,Ouvriers,03-02,Allier,Auvergne-Rhône-Alpes,RN,rn,056,1
+PA793194,Lionel,Vuibert,M,1968,Cadres et professions intellectuelles supérieures,08-01,Ardennes,Grand Est,NI,other,402,1
+PA793210,Laurent,Panifous,M,1976,"Artisans, commerçants, chefs d'entreprises",09-02,Ariège,Occitanie,LIOT,other,,0
+PA793214,Audrey,Abadie-Amiel,F,1974,Cadres et professions intellectuelles supérieures,09-02,Ariège,Occitanie,LIOT,other,466,1
+PA793218,Jordan,Guitton,M,1995,Cadres et professions intellectuelles supérieures,10-01,Aube,Grand Est,RN,rn,127,1
+PA793230,Angélique,Ranc,F,1988,Sans profession déclarée,10-03,Aube,Grand Est,RN,rn,019,1
+PA793238,Christophe,Barthès,M,1966,Agriculteurs exploitants,11-01,Aude,Occitanie,RN,rn,,0
+PA793246,Frédéric,Falcon,M,1985,"Artisans, commerçants, chefs d'entreprises",11-02,Aude,Occitanie,RN,rn,043,1
+PA793254,Julien,Rancoule,M,1993,Cadres et professions intellectuelles supérieures,11-03,Aude,Occitanie,RN,rn,136,1
+PA793262,Laurent,Alexandre,M,1973,Ouvriers,12-02,Aveyron,Occitanie,LFI-NFP,left,571,1
+PA793270,Jean-François,Rousset,M,1952,Cadres et professions intellectuelles supérieures,12-03,Aveyron,Occitanie,EPR,centre,303,1
+PA793290,Gisèle,Lelouis,F,1952,Sans profession déclarée,13-03,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,RN,rn,146,1
+PA793298,Lionel,Tivoli,M,1988,"Artisans, commerçants, chefs d'entreprises",06-02,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,RN,rn,150,1
+PA793314,Alexandra,Masson,F,1971,Cadres et professions intellectuelles supérieures,06-04,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,RN,rn,,0
+PA793322,Christelle,D'Intorni,F,1985,Cadres et professions intellectuelles supérieures,06-05,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,UDR,rn,093,1
+PA793330,Bryan,Masson,M,1996,Professions intermédiaires,06-06,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,RN,rn,,0
+PA793334,Cyril,Tribuiani,M,1981,Professions intermédiaires,06-06,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,RN,rn,109,1
+PA793342,Alexandra,Martin (Alpes-Maritimes),F,1968,Employés,06-08,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,DR,right,204,1
+PA793354,Joëlle,Mélin,F,1950,Cadres et professions intellectuelles supérieures,13-09,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,RN,rn,017,1
+PA793362,José,Gonzalez,M,1943,Sans profession déclarée,13-10,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,RN,rn,003,1
+PA793374,Romain,Baubry,M,1989,Employés,13-15,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,RN,rn,052,1
+PA793382,Emmanuel,Taché,M,1975,Cadres et professions intellectuelles supérieures,13-16,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,RN,rn,151,1
+PA793394,Arthur,Delaporte,M,1991,Cadres et professions intellectuelles supérieures,14-02,Calvados,Normandie,SOC,left,453,1
+PA793398,Jérémie,Patrier-Leitus,M,1989,Cadres et professions intellectuelles supérieures,14-03,Calvados,Normandie,HOR,centre,240,1
+PA793416,Freddy,Sertin,M,1980,Cadres et professions intellectuelles supérieures,14-06,Calvados,Normandie,EPR,centre,,0
+PA793432,Franck,Allisio,M,1980,Cadres et professions intellectuelles supérieures,13-12,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,RN,rn,063,1
+PA793444,Manuel,Bompard,M,1986,Cadres et professions intellectuelles supérieures,13-04,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,LFI-NFP,left,539,1
+PA793452,Hendrik,Davi,M,1977,Cadres et professions intellectuelles supérieures,13-05,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,ECOS,left,524,1
+PA793464,Sébastien,Delogu,M,1987,Sans profession déclarée,13-07,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,LFI-NFP,left,606,1
+PA793508,Hubert,Brigand,M,1952,Sans profession déclarée,21-04,Côte-d'Or,Bourgogne-Franche-Comté,DR,right,195,1
+PA793520,Mickaël,Cosson,M,1975,Cadres et professions intellectuelles supérieures,22-01,Côtes-d'Armor,Bretagne,DEM,centre,360,1
+PA793528,Chantal,Bouloux,F,1961,Cadres et professions intellectuelles supérieures,22-02,Côtes-d'Armor,Bretagne,EPR,centre,295,1
+PA793532,Murielle,Lepvraud,F,1974,Employés,22-04,Côtes-d'Armor,Bretagne,LFI-NFP,left,650,1
+PA793548,Caroline,Colombier,F,1957,Cadres et professions intellectuelles supérieures,16-03,Charente,Nouvelle-Aquitaine,RN,rn,078,1
+PA793556,Sabine,Gervais,F,1970,Professions intermédiaires,17-01,Charente-Maritime,Nouvelle-Aquitaine,DEM,centre,336,1
+PA793572,Christophe,Plassard,M,1967,Cadres et professions intellectuelles supérieures,17-05,Charente-Maritime,Nouvelle-Aquitaine,HOR,centre,,0
+PA793592,Géraldine,Grangier,F,1975,Cadres et professions intellectuelles supérieures,25-04,Doubs,Bourgogne-Franche-Comté,RN,rn,072,1
+PA793608,Katiana,Levavasseur,F,1970,Ouvriers,27-02,Eure,Normandie,RN,rn,156,1
+PA793616,Kévin,Mauvieux,M,1991,Employés,27-03,Eure,Normandie,RN,rn,073,1
+PA793624,Philippe,Brun,M,1991,Cadres et professions intellectuelles supérieures,27-04,Eure,Normandie,NI,other,484,1
+PA793632,Timothée,Houssin,M,1988,Cadres et professions intellectuelles supérieures,27-05,Eure,Normandie,RN,rn,082,1
+PA793656,Lisette,Pollet,F,1968,Ouvriers,26-02,Drôme,Auvergne-Rhône-Alpes,RN,rn,084,1
+PA793664,Marie,Pochon,F,1990,Cadres et professions intellectuelles supérieures,26-03,Drôme,Auvergne-Rhône-Alpes,ECOS,left,522,1
+PA793672,Christine,Loir,F,1977,Employés,27-01,Eure,Normandie,RN,rn,116,1
+PA793696,Serge,Muller,M,1976,Employés,24-02,Dordogne,Nouvelle-Aquitaine,RN,rn,058,1
+PA793708,Sébastien,Peytavie,M,1982,Professions intermédiaires,24-04,Dordogne,Nouvelle-Aquitaine,ECOS,left,491,1
+PA793716,Laurent,Croizier,M,1975,Cadres et professions intellectuelles supérieures,25-01,Doubs,Bourgogne-Franche-Comté,DEM,centre,329,1
+PA793736,Hadrien,Clouet,M,1991,Cadres et professions intellectuelles supérieures,31-01,Haute-Garonne,Occitanie,LFI-NFP,left,636,1
+PA793744,Anne,Stambach-Terrenoir,F,1980,Cadres et professions intellectuelles supérieures,31-02,Haute-Garonne,Occitanie,LFI-NFP,left,561,1
+PA793756,François,Piquemal,M,1984,Cadres et professions intellectuelles supérieures,31-04,Haute-Garonne,Occitanie,LFI-NFP,left,555,1
+PA793772,Christophe,Bex,M,1961,Sans profession déclarée,31-07,Haute-Garonne,Occitanie,LFI-NFP,left,557,1
+PA793780,Christine,Arrighi,F,1959,Cadres et professions intellectuelles supérieures,31-09,Haute-Garonne,Occitanie,ECOS,left,517,1
+PA793796,David,Taupiac,M,1975,Cadres et professions intellectuelles supérieures,32-02,Gers,Occitanie,LIOT,other,465,1
+PA793816,Mélanie,Thomin,F,1984,Cadres et professions intellectuelles supérieures,29-06,Finistère,Bretagne,SOC,left,433,1
+PA793832,Yoann,Gillet,M,1986,Cadres et professions intellectuelles supérieures,30-01,Gard,Occitanie,RN,rn,126,1
+PA793844,Pascale,Bordes,F,1961,Cadres et professions intellectuelles supérieures,30-03,Gard,Occitanie,RN,rn,,0
+PA793852,Pierre,Meurin,M,1989,Cadres et professions intellectuelles supérieures,30-04,Gard,Occitanie,RN,rn,145,1
+PA793872,Nathalie,Oziol,F,1990,Cadres et professions intellectuelles supérieures,34-02,Hérault,Occitanie,LFI-NFP,left,548,1
+PA793892,Stéphanie,Galzy,F,1981,Cadres et professions intellectuelles supérieures,34-05,Hérault,Occitanie,RN,rn,064,1
+PA793904,Aurélien,Lopez-Liguori,M,1993,Cadres et professions intellectuelles supérieures,34-07,Hérault,Occitanie,RN,rn,,0
+PA793912,Sylvain,Carrière,M,1991,Employés,34-08,Hérault,Occitanie,LFI-NFP,left,621,1
+PA793924,Marie-Sophie,Bernadeau,F,1980,Cadres et professions intellectuelles supérieures,33-10,Gironde,Nouvelle-Aquitaine,EPR,centre,309,1
+PA793928,Edwige,Diaz,F,1987,Cadres et professions intellectuelles supérieures,33-11,Gironde,Nouvelle-Aquitaine,RN,rn,,0
+PA793940,Thomas,Cazenave,M,1978,Cadres et professions intellectuelles supérieures,33-01,Gironde,Nouvelle-Aquitaine,EPR,centre,,0
+PA793944,Alexandra,Martin (Gironde),F,1976,Cadres et professions intellectuelles supérieures,33-01,Gironde,Nouvelle-Aquitaine,EPR,centre,381,1
+PA793948,Nicolas,Thierry,M,1975,Cadres et professions intellectuelles supérieures,33-02,Gironde,Nouvelle-Aquitaine,ECOS,left,503,1
+PA793980,Charles,Fournier,M,1968,Cadres et professions intellectuelles supérieures,37-01,Indre-et-Loire,Centre-Val de Loire,ECOS,left,530,1
+PA793992,Henri,Alfandari,M,1979,Sans profession déclarée,37-03,Indre-et-Loire,Centre-Val de Loire,HOR,centre,244,1
+PA794008,Cyrielle,Chatelain,F,1987,Cadres et professions intellectuelles supérieures,38-02,Isère,Auvergne-Rhône-Alpes,ECOS,left,515,1
+PA794022,Jérémie,Iordanoff,M,1983,Cadres et professions intellectuelles supérieures,38-05,Isère,Auvergne-Rhône-Alpes,ECOS,left,509,1
+PA794030,Alexis,Jolly,M,1990,"Artisans, commerçants, chefs d'entreprises",38-06,Isère,Auvergne-Rhône-Alpes,RN,rn,039,1
+PA794038,Yannick,Neuder,M,1969,Cadres et professions intellectuelles supérieures,38-07,Isère,Auvergne-Rhône-Alpes,DR,right,190,1
+PA794042,Sylvie,Dezarnaud,F,1964,Employés,38-07,Isère,Auvergne-Rhône-Alpes,DR,right,,0
+PA794058,Justine,Gruet,F,1989,Cadres et professions intellectuelles supérieures,39-03,Jura,Bourgogne-Franche-Comté,DR,right,177,1
+PA794082,Mathilde,Hignet,F,1993,Ouvriers,35-04,Ille-et-Vilaine,Bretagne,LFI-NFP,left,611,1
+PA794094,Mickaël,Bouloux,M,1972,Cadres et professions intellectuelles supérieures,35-08,Ille-et-Vilaine,Bretagne,SOC,left,436,1
+PA794106,Andrée,Taurinya,F,1963,Cadres et professions intellectuelles supérieures,42-02,Loire,Auvergne-Rhône-Alpes,LFI-NFP,left,609,1
+PA794114,Emmanuel,Mandon,M,1965,Professions intermédiaires,42-03,Loire,Auvergne-Rhône-Alpes,DEM,centre,332,1
+PA794118,Antoine,Vermorel,M,1993,Cadres et professions intellectuelles supérieures,42-05,Loire,Auvergne-Rhône-Alpes,DR,right,162,1
+PA794130,Andy,Kerbrat,M,1990,Employés,44-02,Loire-Atlantique,Pays de la Loire,LFI-NFP,left,537,1
+PA794138,Ségolène,Amiot,F,1986,Employés,44-03,Loire-Atlantique,Pays de la Loire,LFI-NFP,left,526,1
+PA794146,Julie,Laernoes,F,1982,Sans profession déclarée,44-04,Loire-Atlantique,Pays de la Loire,ECOS,left,511,1
+PA794154,Jean-Claude,Raux,M,1967,Cadres et professions intellectuelles supérieures,44-06,Loire-Atlantique,Pays de la Loire,ECOS,left,498,1
+PA794166,Matthias,Tavel,M,1987,Cadres et professions intellectuelles supérieures,44-08,Loire-Atlantique,Pays de la Loire,LFI-NFP,left,603,1
+PA794178,Jean-Pierre,Taite,M,1962,Sans profession déclarée,42-06,Loire,Auvergne-Rhône-Alpes,DR,right,,0
+PA794182,Jean-Yves,Bonnefoy,M,1959,"Artisans, commerçants, chefs d'entreprises",42-06,Loire,Auvergne-Rhône-Alpes,DR,right,197,1
+PA794198,Roger,Chudeau,M,1949,Cadres et professions intellectuelles supérieures,41-02,Loir-et-Cher,Centre-Val de Loire,RN,rn,007,1
+PA794206,Christophe,Marion,M,1973,Cadres et professions intellectuelles supérieures,41-03,Loir-et-Cher,Centre-Val de Loire,EPR,centre,307,1
+PA794234,François,Gernigon,M,1961,Cadres et professions intellectuelles supérieures,49-01,Maine-et-Loire,Pays de la Loire,HOR,centre,231,1
+PA794262,Patricia,Maussion,F,1968,Agriculteurs exploitants,49-07,Maine-et-Loire,Pays de la Loire,DEM,centre,349,1
+PA794270,Anna,Pic,F,1978,Cadres et professions intellectuelles supérieures,50-04,Manche,Normandie,SOC,left,452,1
+PA794278,Xavier,Albertini,M,1970,Cadres et professions intellectuelles supérieures,51-01,Marne,Grand Est,HOR,centre,216,1
+PA794322,Thomas,Ménagé,M,1992,Cadres et professions intellectuelles supérieures,45-04,Loiret,Centre-Val de Loire,RN,rn,040,1
+PA794330,Anthony,Brosse,M,1980,Professions intermédiaires,45-05,Loiret,Centre-Val de Loire,EPR,centre,388,1
+PA794354,Hélène,Laporte,F,1978,Cadres et professions intellectuelles supérieures,47-02,Lot-et-Garonne,Nouvelle-Aquitaine,RN,rn,028,1
+PA794418,Florence,Goulet,F,1961,Cadres et professions intellectuelles supérieures,55-02,Meuse,Grand Est,RN,rn,024,1
+PA794426,Anne,Le Hénanff,F,1969,"Artisans, commerçants, chefs d'entreprises",56-01,Morbihan,Bretagne,HOR,centre,,0
+PA794430,Michel,Criaud,M,1962,"Artisans, commerçants, chefs d'entreprises",56-01,Morbihan,Bretagne,HOR,centre,245,1
+PA794434,Christophe,Bentz,M,1987,Cadres et professions intellectuelles supérieures,52-01,Haute-Marne,Grand Est,RN,rn,009,1
+PA794442,Laurence,Robert-Dehault,F,1964,Cadres et professions intellectuelles supérieures,52-02,Haute-Marne,Grand Est,RN,rn,141,1
+PA794466,Jean,Moulliere,M,1994,Cadres et professions intellectuelles supérieures,59-06,Nord,Hauts-de-France,HOR,centre,,0
+PA794470,Félicie,Gérard,F,1974,Cadres et professions intellectuelles supérieures,59-07,Nord,Hauts-de-France,HOR,centre,226,1
+PA794478,David,Guiraud,M,1992,Professions intermédiaires,59-08,Nord,Hauts-de-France,LFI-NFP,left,,0
+PA794486,Violette,Spillebout,F,1972,Cadres et professions intellectuelles supérieures,59-09,Nord,Hauts-de-France,EPR,centre,285,1
+PA794494,Roger,Vicot,M,1963,Cadres et professions intellectuelles supérieures,59-11,Nord,Hauts-de-France,SOC,left,439,1
+PA794502,Michaël,Taverne,M,1979,Employés,59-12,Nord,Hauts-de-France,RN,rn,050,1
+PA794518,Pierre,Marle,M,1954,Professions intermédiaires,59-14,Nord,Hauts-de-France,HOR,centre,318,1
+PA794530,Matthieu,Marchio,M,1993,Cadres et professions intellectuelles supérieures,59-16,Nord,Hauts-de-France,RN,rn,051,1
+PA794554,Salvatore,Castiglione,M,1970,Cadres et professions intellectuelles supérieures,59-21,Nord,Hauts-de-France,LIOT,other,,0
+PA794562,Philippe,Ballard,M,1960,Cadres et professions intellectuelles supérieures,60-02,Oise,Hauts-de-France,RN,rn,094,1
+PA794570,Alexandre,Sabatou,M,1993,Cadres et professions intellectuelles supérieures,60-03,Oise,Hauts-de-France,RN,rn,062,1
+PA794578,Véronique,Ludmann,F,1963,Professions intermédiaires,60-04,Oise,Hauts-de-France,HOR,centre,320,1
+PA794582,Kévin,Pfeffer,M,1990,Cadres et professions intellectuelles supérieures,57-06,Moselle,Grand Est,RN,rn,100,1
+PA794590,Alexandre,Loubet,M,1994,Cadres et professions intellectuelles supérieures,57-07,Moselle,Grand Est,RN,rn,123,1
+PA794598,Laurent,Jacobelli,M,1969,Cadres et professions intellectuelles supérieures,57-08,Moselle,Grand Est,RN,rn,054,1
+PA794658,Philippe,Fait,M,1969,Professions intermédiaires,62-04,Pas-de-Calais,Hauts-de-France,HOR,centre,319,1
+PA794670,Caroline,Parmentier,F,1965,Cadres et professions intellectuelles supérieures,62-09,Pas-de-Calais,Hauts-de-France,RN,rn,101,1
+PA794678,Thierry,Frappé,M,1952,Cadres et professions intellectuelles supérieures,62-10,Pas-de-Calais,Hauts-de-France,RN,rn,048,1
+PA794686,Marianne,Maximi,F,1985,Professions intermédiaires,63-01,Puy-de-Dôme,Auvergne-Rhône-Alpes,LFI-NFP,left,628,1
+PA794702,Delphine,Lingemann,F,1972,Cadres et professions intellectuelles supérieures,63-04,Puy-de-Dôme,Auvergne-Rhône-Alpes,DEM,centre,340,1
+PA794710,Julien,Brugerolles,M,1982,Cadres et professions intellectuelles supérieures,63-05,Puy-de-Dôme,Auvergne-Rhône-Alpes,GDR,left,587,1
+PA794718,Christine,Engrand,F,1955,Cadres et professions intellectuelles supérieures,62-06,Pas-de-Calais,Hauts-de-France,NI,other,158,1
+PA794734,Michel,Guiniot,M,1954,Cadres et professions intellectuelles supérieures,60-06,Oise,Hauts-de-France,RN,rn,008,1
+PA794750,Thierry,Liger,M,1970,"Artisans, commerçants, chefs d'entreprises",61-02,Orne,Normandie,DR,right,196,1
+PA794762,Sandrine,Dogor-Such,F,1970,Employés,66-03,Pyrénées-Orientales,Occitanie,RN,rn,059,1
+PA794770,Michèle,Martinez,F,1968,Professions intermédiaires,66-04,Pyrénées-Orientales,Occitanie,RN,rn,129,1
+PA794778,Sandra,Regol,F,1978,Sans profession déclarée,67-01,Bas-Rhin,Grand Est,ECOS,left,501,1
+PA794786,Emmanuel,Fernandes,M,1980,Professions intermédiaires,67-02,Bas-Rhin,Grand Est,LFI-NFP,left,547,1
+PA794798,Françoise,Buffet,F,1953,Sans profession déclarée,67-04,Bas-Rhin,Grand Est,EPR,centre,365,1
+PA794802,Charles,Sitzenstuhl,M,1988,Cadres et professions intellectuelles supérieures,67-05,Bas-Rhin,Grand Est,EPR,centre,364,1
+PA794810,Louise,Morel,F,1995,Cadres et professions intellectuelles supérieures,67-06,Bas-Rhin,Grand Est,DEM,centre,335,1
+PA794830,Hubert,Ott,M,1964,Cadres et professions intellectuelles supérieures,68-02,Haut-Rhin,Grand Est,DEM,centre,356,1
+PA794838,Didier,Lemaire,M,1975,Employés,68-03,Haut-Rhin,Grand Est,HOR,centre,242,1
+PA794854,Iñaki,Echaniz,M,1993,Cadres et professions intellectuelles supérieures,64-04,Pyrénées-Atlantiques,Nouvelle-Aquitaine,SOC,left,550,1
+PA794870,Sylvie,Ferrer,F,1967,Sans profession déclarée,65-01,Hautes-Pyrénées,Occitanie,LFI-NFP,left,624,1
+PA794886,Sophie,Blanc,F,1968,Cadres et professions intellectuelles supérieures,66-01,Pyrénées-Orientales,Occitanie,RN,rn,117,1
+PA794894,Anaïs,Sabatini,F,1990,Cadres et professions intellectuelles supérieures,66-02,Pyrénées-Orientales,Occitanie,RN,rn,138,1
+PA794906,Gabriel,Amard,M,1967,Cadres et professions intellectuelles supérieures,69-06,Rhône,Auvergne-Rhône-Alpes,LFI-NFP,left,,0
+PA794938,Idir,Boumertit,M,1974,Professions intermédiaires,69-14,Rhône,Auvergne-Rhône-Alpes,LFI-NFP,left,619,1
+PA794946,Antoine,Villedieu,M,1989,Employés,70-01,Haute-Saône,Bourgogne-Franche-Comté,RN,rn,030,1
+PA794954,Emeric,Salmon,M,1973,Cadres et professions intellectuelles supérieures,70-02,Haute-Saône,Bourgogne-Franche-Comté,RN,rn,001,1
+PA794982,Julie,Delpech,F,1989,Cadres et professions intellectuelles supérieures,72-01,Sarthe,Pays de la Loire,EPR,centre,273,1
+PA794994,Alexandre,Portier,M,1990,Cadres et professions intellectuelles supérieures,69-09,Rhône,Auvergne-Rhône-Alpes,DR,right,173,1
+PA795010,Marie-Charlotte,Garin,F,1995,Cadres et professions intellectuelles supérieures,69-03,Rhône,Auvergne-Rhône-Alpes,ECOS,left,507,1
+PA795026,Anne-Cécile,Violland,F,1973,Professions intermédiaires,74-05,Haute-Savoie,Auvergne-Rhône-Alpes,HOR,centre,224,1
+PA795046,Caroline,Yadan,F,1968,Cadres et professions intellectuelles supérieures,099-08,Français établis hors de France,Français établis hors de France,EPR,centre,324,1
+PA795050,Astrid,Panosyan-Bouvet,F,1971,"Artisans, commerçants, chefs d'entreprises",75-04,Paris,Ile-de-France,EPR,centre,,0
+PA795076,Sandrine,Rousseau,F,1972,Cadres et professions intellectuelles supérieures,75-09,Paris,Ile-de-France,ECOS,left,508,1
+PA795084,Rodrigo,Arenas,M,1974,Cadres et professions intellectuelles supérieures,75-10,Paris,Ile-de-France,LFI-NFP,left,610,1
+PA795100,Éric,Martineau,M,1968,Agriculteurs exploitants,72-03,Sarthe,Pays de la Loire,DEM,centre,351,1
+PA795108,Élise,Leboucher,F,1982,Professions intermédiaires,72-04,Sarthe,Pays de la Loire,LFI-NFP,left,538,1
+PA795120,Marina,Ferrari,F,1973,Cadres et professions intellectuelles supérieures,73-01,Savoie,Auvergne-Rhône-Alpes,DEM,centre,,0
+PA795124,Didier,Padey,M,1965,Cadres et professions intellectuelles supérieures,73-01,Savoie,Auvergne-Rhône-Alpes,DEM,centre,372,1
+PA795136,Jean-François,Coulomme,M,1966,Cadres et professions intellectuelles supérieures,73-04,Savoie,Auvergne-Rhône-Alpes,LFI-NFP,left,637,1
+PA795144,Antoine,Armand,M,1991,Cadres et professions intellectuelles supérieures,74-02,Haute-Savoie,Auvergne-Rhône-Alpes,EPR,centre,,0
+PA795156,Fatiha,Keloua Hachi,F,1971,Cadres et professions intellectuelles supérieures,93-08,Seine-Saint-Denis,Ile-de-France,SOC,left,416,1
+PA795164,Aurélie,Trouvé,F,1979,Cadres et professions intellectuelles supérieures,93-09,Seine-Saint-Denis,Ile-de-France,LFI-NFP,left,618,1
+PA795176,Nicolas,Metzdorf,M,1988,Cadres et professions intellectuelles supérieures,988-01,Nouvelle-Calédonie,Nouvelle-Calédonie,EPR,centre,385,1
+PA795200,Alma,Dufour,F,1990,Cadres et professions intellectuelles supérieures,76-04,Seine-Maritime,Normandie,LFI-NFP,left,536,1
+PA795228,Nadège,Abomangoli,F,1975,Cadres et professions intellectuelles supérieures,93-10,Seine-Saint-Denis,Ile-de-France,LFI-NFP,left,627,1
+PA795240,Mereana,Reid Arbelot,F,1970,Cadres et professions intellectuelles supérieures,987-03,Polynésie Française,Polynésie française,GDR,left,580,1
+PA795244,Stéphane,Lenormand,M,1964,Cadres et professions intellectuelles supérieures,975-01,Saint-Pierre-et-Miquelon,Saint-Pierre-et-Miquelon,LIOT,other,456,1
+PA795258,Frantz,Gumbs,M,1954,Cadres et professions intellectuelles supérieures,977-01,Saint-Barthélemy et Saint-Martin,Saint-Barthélemy et Saint-Martin,DEM,centre,348,1
+PA795270,Marie-Agnès,Poussier-Winsback,F,1967,Cadres et professions intellectuelles supérieures,76-09,Seine-Maritime,Normandie,HOR,centre,217,1
+PA795278,Béatrice,Bellamy,F,1966,Cadres et professions intellectuelles supérieures,85-02,Vendée,Pays de la Loire,HOR,centre,,0
+PA795298,Jérôme,Legavre,M,1972,Cadres et professions intellectuelles supérieures,93-12,Seine-Saint-Denis,Ile-de-France,LFI-NFP,left,649,1
+PA795310,Clémence,Guetté,F,1991,Cadres et professions intellectuelles supérieures,94-02,Val-de-Marne,Ile-de-France,LFI-NFP,left,634,1
+PA795318,Louis,Boyard,M,2000,Sans profession déclarée,94-03,Val-de-Marne,Ile-de-France,LFI-NFP,left,630,1
+PA795326,Christopher,Weissberg,M,1985,Cadres et professions intellectuelles supérieures,099-01,Français établis hors de France,Français établis hors de France,EPR,centre,297,1
+PA795330,Eléonore,Caroit,F,1985,Cadres et professions intellectuelles supérieures,099-02,Français établis hors de France,Français établis hors de France,EPR,centre,,0
+PA795334,Benoît,Larrouquis,M,1969,"Artisans, commerçants, chefs d'entreprises",099-02,Français établis hors de France,Français établis hors de France,EPR,centre,368,1
+PA795350,Frédéric,Valletoux,M,1966,Cadres et professions intellectuelles supérieures,77-02,Seine-et-Marne,Ile-de-France,HOR,centre,213,1
+PA795362,Lisa,Belluco,F,1988,Cadres et professions intellectuelles supérieures,86-01,Vienne,Nouvelle-Aquitaine,ECOS,left,532,1
+PA795374,Pascal,Lecamp,M,1958,Cadres et professions intellectuelles supérieures,86-03,Vienne,Nouvelle-Aquitaine,DEM,centre,341,1
+PA795386,Mathieu,Lefèvre,M,1986,Cadres et professions intellectuelles supérieures,94-05,Val-de-Marne,Ile-de-France,EPR,centre,,0
+PA795390,Sandrine,Lalanne,F,1973,Cadres et professions intellectuelles supérieures,94-05,Val-de-Marne,Ile-de-France,EPR,centre,389,1
+PA795402,Nathalie,Coggia,F,1977,Cadres et professions intellectuelles supérieures,099-05,Français établis hors de France,Français établis hors de France,EPR,centre,326,1
+PA795410,Béatrice,Roullaud,F,1960,Cadres et professions intellectuelles supérieures,77-06,Seine-et-Marne,Ile-de-France,RN,rn,152,1
+PA795422,Damien,Maudet,M,1996,Cadres et professions intellectuelles supérieures,87-01,Haute-Vienne,Nouvelle-Aquitaine,LFI-NFP,left,644,1
+PA795430,Stéphane,Delautrette,M,1972,Cadres et professions intellectuelles supérieures,87-02,Haute-Vienne,Nouvelle-Aquitaine,SOC,left,432,1
+PA795454,Karim,Ben Cheikh,M,1977,Cadres et professions intellectuelles supérieures,099-09,Français établis hors de France,Français établis hors de France,ECOS,left,542,1
+PA795466,Ersilia,Soudais,F,1988,Cadres et professions intellectuelles supérieures,77-07,Seine-et-Marne,Ile-de-France,LFI-NFP,left,572,1
+PA795482,Manon,Meunier,F,1996,Cadres et professions intellectuelles supérieures,87-03,Haute-Vienne,Nouvelle-Aquitaine,LFI-NFP,left,642,1
+PA795516,Maxime,Laisney,M,1981,Cadres et professions intellectuelles supérieures,77-10,Seine-et-Marne,Ile-de-France,LFI-NFP,left,596,1
+PA795528,Charles,Rodwell,M,1996,Cadres et professions intellectuelles supérieures,78-01,Yvelines,Ile-de-France,EPR,centre,276,1
+PA795540,Daniel,Grenon,M,1948,Sans profession déclarée,89-01,Yonne,Bourgogne-Franche-Comté,NI,other,157,1
+PA795552,Julien,Odoul,M,1985,Cadres et professions intellectuelles supérieures,89-03,Yonne,Bourgogne-Franche-Comté,RN,rn,090,1
+PA795588,Farida,Amrani,F,1976,Employés,91-01,Essonne,Ile-de-France,LFI-NFP,left,643,1
+PA795596,Paul,Vannier,M,1985,Cadres et professions intellectuelles supérieures,95-05,Val-d'Oise,Ile-de-France,LFI-NFP,left,573,1
+PA795616,Carlos Martens,Bilongo,M,1990,Cadres et professions intellectuelles supérieures,95-08,Val-d'Oise,Ile-de-France,LFI-NFP,left,604,1
+PA795636,Benjamin,Lucas-Lundy,M,1990,Sans profession déclarée,78-08,Yvelines,Ile-de-France,ECOS,left,514,1
+PA795644,Nathalie,Da Conceicao Carvalho,F,1966,Cadres et professions intellectuelles supérieures,91-02,Essonne,Ile-de-France,RN,rn,140,1
+PA795664,Paul,Midy,M,1983,"Artisans, commerçants, chefs d'entreprises",91-05,Essonne,Ile-de-France,EPR,centre,268,1
+PA795672,Arnaud,Le Gall,M,1980,Cadres et professions intellectuelles supérieures,95-09,Val-d'Oise,Ile-de-France,LFI-NFP,left,612,1
+PA795722,Karl,Olive,M,1969,Cadres et professions intellectuelles supérieures,78-12,Yvelines,Ile-de-France,EPR,centre,375,1
+PA795730,Bastien,Marchive,M,1990,Cadres et professions intellectuelles supérieures,79-01,Deux-Sèvres,Nouvelle-Aquitaine,EPR,centre,377,1
+PA795746,Antoine,Léaument,M,1989,Cadres et professions intellectuelles supérieures,91-10,Essonne,Ile-de-France,LFI-NFP,left,645,1
+PA795762,Elie,Califer,M,1954,Sans profession déclarée,971-04,Guadeloupe,Guadeloupe,SOC,left,437,1
+PA795778,Jean-Philippe,Tanguy,M,1986,Cadres et professions intellectuelles supérieures,80-04,Somme,Hauts-de-France,RN,rn,035,1
+PA795786,Yaël,Ménaché,F,1985,Professions intermédiaires,80-05,Somme,Hauts-de-France,RN,rn,155,1
+PA795808,Sabrina,Sebaihi,F,1981,Cadres et professions intellectuelles supérieures,92-04,Hauts-de-Seine,Ile-de-France,ECOS,left,499,1
+PA795820,Marcellin,Nadeau,M,1962,Cadres et professions intellectuelles supérieures,972-02,Martinique,Martinique,GDR,left,581,1
+PA795844,Karen,Erodi,F,1977,Cadres et professions intellectuelles supérieures,81-02,Tarn,Occitanie,LFI-NFP,left,546,1
+PA795864,Pierre,Cazeneuve,M,1995,Cadres et professions intellectuelles supérieures,92-07,Hauts-de-Seine,Ile-de-France,EPR,centre,284,1
+PA795868,Jean-Victor,Castor,M,1962,Cadres et professions intellectuelles supérieures,973-01,Guyane,Guyane,GDR,left,591,1
+PA795876,Davy,Rimane,M,1979,Professions intermédiaires,973-02,Guyane,Guyane,GDR,left,590,1
+PA795884,Marc,Ferracci,M,1977,Cadres et professions intellectuelles supérieures,099-06,Français établis hors de France,Français établis hors de France,EPR,centre,270,1
+PA795888,Marie-Ange,Rousselot,F,1987,Cadres et professions intellectuelles supérieures,099-06,Français établis hors de France,Français établis hors de France,EPR,centre,,0
+PA795900,Marine,Hamelet,F,1967,Employés,82-02,Tarn-et-Garonne,Occitanie,RN,rn,006,1
+PA795908,Yannick,Chenevard,M,1959,Cadres et professions intellectuelles supérieures,83-01,Var,Provence-Alpes-Côte d'Azur,EPR,centre,311,1
+PA795912,Laure,Lavalette,F,1976,Sans profession déclarée,83-02,Var,Provence-Alpes-Côte d'Azur,RN,rn,108,1
+PA795920,Prisca,Thevenot,F,1985,Professions intermédiaires,92-08,Hauts-de-Seine,Ile-de-France,EPR,centre,274,1
+PA795950,David,Amiel,M,1992,Cadres et professions intellectuelles supérieures,75-13,Paris,Ile-de-France,EPR,centre,,0
+PA795954,Catherine,Ibled,F,1975,Cadres et professions intellectuelles supérieures,75-13,Paris,Ile-de-France,EPR,centre,280,1
+PA795958,Benjamin,Haddad,M,1985,Cadres et professions intellectuelles supérieures,75-14,Paris,Ile-de-France,EPR,centre,,0
+PA795962,Joséphine,Missoffe,F,1973,Professions intermédiaires,75-14,Paris,Ile-de-France,EPR,centre,323,1
+PA795966,Stéphane,Rambaud,M,1960,Sans profession déclarée,83-03,Var,Provence-Alpes-Côte d'Azur,RN,rn,076,1
+PA795974,Philippe,Lottiaux,M,1966,Cadres et professions intellectuelles supérieures,83-04,Var,Provence-Alpes-Côte d'Azur,RN,rn,022,1
+PA795982,Aurélien,Saintoul,M,1988,Cadres et professions intellectuelles supérieures,92-11,Hauts-de-Seine,Ile-de-France,LFI-NFP,left,558,1
+PA795990,Maud,Bregeon,F,1991,Cadres et professions intellectuelles supérieures,92-13,Hauts-de-Seine,Ile-de-France,EPR,centre,,0
+PA795998,Émeline,K/Bidi,F,1987,Cadres et professions intellectuelles supérieures,974-04,Réunion,Réunion,GDR,left,578,1
+PA796010,Frédéric,Maillot,M,1986,Professions intermédiaires,974-06,Réunion,Réunion,GDR,left,577,1
+PA796018,Danielle,Simonnet,F,1971,Cadres et professions intellectuelles supérieures,75-15,Paris,Ile-de-France,ECOS,left,502,1
+PA796026,Julie,Lechanteux,F,1977,Sans profession déclarée,83-05,Var,Provence-Alpes-Côte d'Azur,RN,rn,053,1
+PA796034,Frank,Giletti,M,1973,Cadres et professions intellectuelles supérieures,83-06,Var,Provence-Alpes-Côte d'Azur,RN,rn,,0
+PA796042,Frédéric,Boccaletti,M,1973,Sans profession déclarée,83-07,Var,Provence-Alpes-Côte d'Azur,RN,rn,012,1
+PA796050,Philippe,Schreck,M,1972,Cadres et professions intellectuelles supérieures,83-08,Var,Provence-Alpes-Côte d'Azur,RN,rn,015,1
+PA796062,Thomas,Portes,M,1985,Employés,93-03,Seine-Saint-Denis,Ile-de-France,LFI-NFP,left,633,1
+PA796070,Perceval,Gaillard,M,1983,Professions intermédiaires,974-07,Réunion,Réunion,LFI-NFP,left,638,1
+PA796078,Estelle,Youssouffa,F,1978,Cadres et professions intellectuelles supérieures,976-01,Mayotte,Mayotte,LIOT,other,382,1
+PA796090,Aymeric,Caron,M,1971,Cadres et professions intellectuelles supérieures,75-18,Paris,Ile-de-France,LFI-NFP,left,528,1
+PA796106,Édouard,Bénard,M,1995,Employés,76-03,Seine-Maritime,Normandie,GDR,left,585,1
+PA796118,Bénédicte,Auzanot,F,1972,Sans profession déclarée,84-02,Vaucluse,Provence-Alpes-Côte d'Azur,RN,rn,079,1
+PA805166,Anne,Bergantz,F,1968,Cadres et professions intellectuelles supérieures,78-02,Yvelines,Ile-de-France,DEM,centre,358,1
+PA817203,Laure,Miller,F,1983,Cadres et professions intellectuelles supérieures,51-02,Marne,Grand Est,EPR,centre,250,1
+PA817211,René,Pilato,M,1962,Cadres et professions intellectuelles supérieures,16-01,Charente,Nouvelle-Aquitaine,LFI-NFP,left,520,1
+PA822617,Martine,Froger,F,1961,Cadres et professions intellectuelles supérieures,09-01,Ariège,Occitanie,SOC,left,485,1
+PA826635,Aurélien,Rousseau,M,1976,Cadres et professions intellectuelles supérieures,78-07,Yvelines,Ile-de-France,SOC,left,425,1
+PA840067,Gabriel,Tomatis,M,1999,Sans profession déclarée,06-04,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,RN,rn,070,1
+PA840075,Eddy,Casterman,M,1996,Sans profession déclarée,02-03,Aisne,Hauts-de-France,RN,rn,067,1
+PA840107,Bernard,Chaumeil,M,1958,Cadres et professions intellectuelles supérieures,34-07,Hérault,Occitanie,RN,rn,125,1
+PA840119,Sandra,Delannoy,F,1974,"Artisans, commerçants, chefs d'entreprises",59-03,Nord,Hauts-de-France,NI,other,322,1
+PA840135,Alexandre,Dufosset,M,1998,Employés,59-18,Nord,Hauts-de-France,RN,rn,038,1
+PA840143,Guillaume,Florquin,M,1993,Cadres et professions intellectuelles supérieures,59-20,Nord,Hauts-de-France,RN,rn,130,1
+PA840159,Bruno,Clavet,M,1989,Professions intermédiaires,62-03,Pas-de-Calais,Hauts-de-France,RN,rn,044,1
+PA840171,Emmanuel,Grégoire,M,1977,Cadres et professions intellectuelles supérieures,75-07,Paris,Ile-de-France,SOC,left,,0
+PA840175,Dorine,Bregman,F,1962,Cadres et professions intellectuelles supérieures,75-07,Paris,Ile-de-France,SOC,left,568,1
+PA840235,Moerani,Frébault,M,1988,Cadres et professions intellectuelles supérieures,987-01,Polynésie Française,Polynésie française,EPR,centre,399,1
+PA840657,Sophie,Ricourt Vaginay,F,1969,Cadres et professions intellectuelles supérieures,04-02,Alpes-de-Haute-Provence,Provence-Alpes-Côte d'Azur,UDR,rn,092,1
+PA840665,Marie-José,Allemand,F,1970,Agriculteurs exploitants,05-01,Hautes-Alpes,Provence-Alpes-Côte d'Azur,SOC,left,444,1
+PA840673,Valérie,Rossi,F,1964,Cadres et professions intellectuelles supérieures,05-02,Hautes-Alpes,Provence-Alpes-Côte d'Azur,SOC,left,472,1
+PA840685,Vincent,Trébuchet,M,1988,Cadres et professions intellectuelles supérieures,07-02,Ardèche,Auvergne-Rhône-Alpes,UDR,rn,105,1
+PA840701,Bernard,Chaix,M,1965,"Artisans, commerçants, chefs d'entreprises",06-03,Alpes-Maritimes,Provence-Alpes-Côte d'Azur,UDR,rn,087,1
+PA840713,Sophie,Delorme Duret,F,1971,Cadres et professions intellectuelles supérieures,01-03,Ain,Auvergne-Rhône-Alpes,EPR,centre,,0
+PA840721,Marc,Chavent,M,1968,Cadres et professions intellectuelles supérieures,01-05,Ain,Auvergne-Rhône-Alpes,UDR,rn,104,1
+PA840737,Flavien,Termet,M,2002,Cadres et professions intellectuelles supérieures,08-01,Ardennes,Grand Est,RN,rn,,0
+PA840745,Édouard,Jordan,M,1987,Cadres et professions intellectuelles supérieures,11-01,Aude,Occitanie,RN,rn,057,1
+PA840757,Monique,Griseti,F,1960,"Artisans, commerçants, chefs d'entreprises",13-01,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,RN,rn,135,1
+PA840765,Laurent,Lhardit,M,1963,Cadres et professions intellectuelles supérieures,13-02,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,SOC,left,445,1
+PA840773,Olivier,Fayssat,M,1968,"Artisans, commerçants, chefs d'entreprises",13-06,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,UDR,rn,103,1
+PA840781,Romain,Tonussi,M,1996,Professions intermédiaires,13-08,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,RN,rn,085,1
+PA840793,Marc,Pena,M,1960,Professions intermédiaires,13-11,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,SOC,left,446,1
+PA840801,Emmanuel,Fouquart,M,1966,Employés,13-13,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,RN,rn,014,1
+PA840809,Gérault,Verny,M,1984,"Artisans, commerçants, chefs d'entreprises",13-14,Bouches-du-Rhône,Provence-Alpes-Côte d'Azur,UDR,rn,088,1
+PA840817,Joël,Bruneau,M,1963,Cadres et professions intellectuelles supérieures,14-01,Calvados,Normandie,LIOT,other,393,1
+PA840829,Fabrice,Barusseau,M,1970,Cadres et professions intellectuelles supérieures,17-03,Charente-Maritime,Nouvelle-Aquitaine,SOC,left,567,1
+PA840837,Pascal,Markowsky,M,1954,Sans profession déclarée,17-04,Charente-Maritime,Nouvelle-Aquitaine,RN,rn,023,1
+PA840857,Nadine,Lechon,F,1963,Agriculteurs exploitants,24-01,Dordogne,Nouvelle-Aquitaine,RN,rn,119,1
+PA840869,Florence,Joubert,F,1965,Cadres et professions intellectuelles supérieures,24-03,Dordogne,Nouvelle-Aquitaine,RN,rn,047,1
+PA840889,Matthieu,Bloch,M,1983,Cadres et professions intellectuelles supérieures,25-03,Doubs,Bourgogne-Franche-Comté,UDR,rn,091,1
+PA840903,Paul,Christophle,M,1987,Cadres et professions intellectuelles supérieures,26-01,Drôme,Auvergne-Rhône-Alpes,SOC,left,553,1
+PA840915,Thibaut,Monnier,M,1987,Cadres et professions intellectuelles supérieures,26-04,Drôme,Auvergne-Rhône-Alpes,RN,rn,068,1
+PA840939,Océane,Godard,F,1982,Cadres et professions intellectuelles supérieures,21-01,Côte-d'Or,Bourgogne-Franche-Comté,SOC,left,450,1
+PA840947,Catherine,Hervieu,F,1958,Sans profession déclarée,21-02,Côte-d'Or,Bourgogne-Franche-Comté,ECOS,left,531,1
+PA840955,Pierre,Pribetich,M,1956,Professions intermédiaires,21-03,Côte-d'Or,Bourgogne-Franche-Comté,SOC,left,422,1
+PA840967,René,Lioret,M,1952,Sans profession déclarée,21-05,Côte-d'Or,Bourgogne-Franche-Comté,RN,rn,154,1
+PA840979,Corentin,Le Fur,M,1989,Cadres et professions intellectuelles supérieures,22-03,Côtes-d'Armor,Bretagne,DR,right,211,1
+PA840983,Bartolomé,Lenoir,M,1991,Cadres et professions intellectuelles supérieures,23-01,Creuse,Nouvelle-Aquitaine,UDR,rn,114,1
+PA840997,Benoît,Biteau,M,1967,Agriculteurs exploitants,17-02,Charente-Maritime,Nouvelle-Aquitaine,ECOS,left,533,1
+PA841013,Isabelle,Mesnard,F,1967,Sans profession déclarée,28-01,Eure-et-Loir,Centre-Val de Loire,HOR,centre,,0
+PA841017,Harold,Huwart,M,1982,Cadres et professions intellectuelles supérieures,28-03,Eure-et-Loir,Centre-Val de Loire,LIOT,other,,0
+PA841023,Pierre-Yves,Cadalen,M,1992,Cadres et professions intellectuelles supérieures,29-02,Finistère,Bretagne,LFI-NFP,left,570,1
+PA841047,François-Xavier,Ceccoli,M,1968,"Artisans, commerçants, chefs d'entreprises",2B-02,Haute-Corse,Corse,DR,right,203,1
+PA841059,Catherine,Dellong Meng,F,1960,Cadres et professions intellectuelles supérieures,30-03,Gard,Occitanie,RN,rn,080,1
+PA841067,Alexandre,Allegret-Pilot,M,1989,Cadres et professions intellectuelles supérieures,30-05,Gard,Occitanie,UDR,rn,113,1
+PA841075,Sylvie,Josserand,F,1968,Cadres et professions intellectuelles supérieures,30-06,Gard,Occitanie,RN,rn,,0
+PA841091,Arnaud,Simion,M,1968,Cadres et professions intellectuelles supérieures,31-06,Haute-Garonne,Occitanie,SOC,left,473,1
+PA841107,Jacques,Oberti,M,1960,Cadres et professions intellectuelles supérieures,31-10,Haute-Garonne,Occitanie,SOC,left,474,1
+PA841131,Manon,Bouquin,F,1992,Cadres et professions intellectuelles supérieures,34-04,Hérault,Occitanie,RN,rn,,0
+PA841139,Julien,Gabarron,M,1981,Cadres et professions intellectuelles supérieures,34-06,Hérault,Occitanie,RN,rn,049,1
+PA841151,Alix,Fruchon,F,1994,,36-02,Indre,Centre-Val de Loire,DR,right,206,1
+PA841167,Hugo,Prevost,M,1999,Sans profession déclarée,38-01,Isère,Auvergne-Rhône-Alpes,NI,other,,0
+PA841183,Hanane,Mansouri,F,2000,Sans profession déclarée,38-08,Isère,Auvergne-Rhône-Alpes,UDR,rn,097,1
+PA841191,Sandrine,Nosbé,F,1972,Employés,38-09,Isère,Auvergne-Rhône-Alpes,LFI-NFP,left,639,1
+PA841199,Thierry,Perez,M,1966,Cadres et professions intellectuelles supérieures,38-10,Isère,Auvergne-Rhône-Alpes,RN,rn,139,1
+PA841207,Charles,Alloncle,M,1993,Cadres et professions intellectuelles supérieures,34-09,Hérault,Occitanie,UDR,rn,106,1
+PA841215,Marie,Mesmeur,F,1994,Professions intermédiaires,35-01,Ille-et-Vilaine,Bretagne,LFI-NFP,left,597,1
+PA841223,Tristan,Lahais,M,1983,Cadres et professions intellectuelles supérieures,35-02,Ille-et-Vilaine,Bretagne,ECOS,left,525,1
+PA841243,Sébastien,Saint-Pasteur,M,1980,Cadres et professions intellectuelles supérieures,33-07,Gironde,Nouvelle-Aquitaine,SOC,left,566,1
+PA841251,Mathilde,Feld,F,1969,Cadres et professions intellectuelles supérieures,33-12,Gironde,Nouvelle-Aquitaine,LFI-NFP,left,629,1
+PA841295,Pierrick,Courbon,M,1985,Cadres et professions intellectuelles supérieures,42-01,Loire,Auvergne-Rhône-Alpes,SOC,left,554,1
+PA841315,Karim,Benbrahim,M,1980,Cadres et professions intellectuelles supérieures,44-01,Loire-Atlantique,Pays de la Loire,SOC,left,565,1
+PA841327,Fabrice,Roussel,M,1973,Professions intermédiaires,44-05,Loire-Atlantique,Pays de la Loire,SOC,left,460,1
+PA841339,Jean-Michel,Brard,M,1968,"Artisans, commerçants, chefs d'entreprises",44-09,Loire-Atlantique,Pays de la Loire,HOR,centre,235,1
+PA841347,Stéphane,Chouin,M,1969,,45-01,Loiret,Centre-Val de Loire,NI,other,,0
+PA841351,Emmanuel,Duplessy,M,1990,Cadres et professions intellectuelles supérieures,45-02,Loiret,Centre-Val de Loire,ECOS,left,543,1
+PA841359,Constance,de Pélichy,F,1986,Cadres et professions intellectuelles supérieures,45-03,Loiret,Centre-Val de Loire,LIOT,other,478,1
+PA841367,Christophe,Proença,M,1966,Professions intermédiaires,46-02,Lot,Occitanie,SOC,left,488,1
+PA841377,Emeline,Rey-Rinchet,F,1988,Cadres et professions intellectuelles supérieures,47-03,Lot-et-Garonne,Nouvelle-Aquitaine,DR,right,207,1
+PA841381,Sophie,Pantel,F,1971,Professions intermédiaires,48-01,Lozère,Occitanie,SOC,left,463,1
+PA841395,Maxime,Michelet,M,1992,Cadres et professions intellectuelles supérieures,51-03,Marne,Grand Est,UDR,rn,112,1
+PA841419,Damien,Girard,M,1973,Cadres et professions intellectuelles supérieures,56-05,Morbihan,Bretagne,ECOS,left,496,1
+PA841431,Nathalie,Colin-Oesterlé,F,1965,Cadres et professions intellectuelles supérieures,57-03,Moselle,Grand Est,HOR,centre,243,1
+PA841439,Pascal,Jenft,M,1966,"Artisans, commerçants, chefs d'entreprises",57-05,Moselle,Grand Est,RN,rn,149,1
+PA841451,Julien,Guibert,M,1984,Professions intermédiaires,58-02,Nièvre,Bourgogne-Franche-Comté,RN,rn,005,1
+PA841463,Estelle,Mercier,F,1973,Cadres et professions intellectuelles supérieures,54-01,Meurthe-et-Moselle,Grand Est,SOC,left,419,1
+PA841471,Stéphane,Hablot,M,1965,Professions intermédiaires,54-02,Meurthe-et-Moselle,Grand Est,SOC,left,569,1
+PA841479,Frédéric,Weber,M,1973,Professions intermédiaires,54-03,Meurthe-et-Moselle,Grand Est,RN,rn,118,1
+PA841487,Anthony,Boulogne,M,1993,Cadres et professions intellectuelles supérieures,54-06,Meurthe-et-Moselle,Grand Est,RN,rn,137,1
+PA841495,Maxime,Amblard,M,1996,Cadres et professions intellectuelles supérieures,55-01,Meuse,Grand Est,RN,rn,010,1
+PA841507,Nicolas,Bonnet,M,1981,Cadres et professions intellectuelles supérieures,63-03,Puy-de-Dôme,Auvergne-Rhône-Alpes,ECOS,left,500,1
+PA841515,Aurélien,Le Coq,M,1996,Employés,59-01,Nord,Hauts-de-France,LFI-NFP,left,594,1
+PA841531,Shéhérazade,Bentorki,F,1986,,59-08,Nord,Hauts-de-France,LFI-NFP,left,625,1
+PA841539,Julien,Gokel,M,1983,Employés,59-13,Nord,Hauts-de-France,SOC,left,,0
+PA841543,Jean,Bodart,M,1946,Sans profession déclarée,59-13,Nord,Hauts-de-France,LIOT,other,457,1
+PA841553,Thierry,Tesson,M,1957,Cadres et professions intellectuelles supérieures,59-17,Nord,Hauts-de-France,RN,rn,021,1
+PA841563,Claire,Marais-Beuil,F,1958,Cadres et professions intellectuelles supérieures,60-01,Oise,Hauts-de-France,RN,rn,133,1
+PA841575,Frédéric-Pierre,Vos,M,1963,Cadres et professions intellectuelles supérieures,60-05,Oise,Hauts-de-France,RN,rn,134,1
+PA841587,David,Magnier,M,1972,Professions intermédiaires,60-07,Oise,Hauts-de-France,RN,rn,013,1
+PA841595,Cendrine,Chazé,F,1977,Employés,61-03,Orne,Normandie,DR,right,200,1
+PA841601,Pauline,Levasseur,F,1991,Cadres et professions intellectuelles supérieures,62-02,Pas-de-Calais,Hauts-de-France,EPR,centre,,0
+PA841605,Antoine,Golliot,M,1985,Professions intermédiaires,62-05,Pas-de-Calais,Hauts-de-France,RN,rn,077,1
+PA841613,Marc,de Fleurian,M,1989,Cadres et professions intellectuelles supérieures,62-07,Pas-de-Calais,Hauts-de-France,RN,rn,144,1
+PA841621,Auguste,Evrard,M,2000,Cadres et professions intellectuelles supérieures,62-08,Pas-de-Calais,Hauts-de-France,RN,rn,143,1
+PA841633,Peio,Dufau,M,1979,Professions intermédiaires,64-06,Pyrénées-Atlantiques,Nouvelle-Aquitaine,SOC,left,551,1
+PA841645,Théo,Bernhardt,M,2000,Professions intermédiaires,67-08,Bas-Rhin,Grand Est,RN,rn,086,1
+PA841657,Anaïs,Belouassa-Cherifi,F,1995,Cadres et professions intellectuelles supérieures,69-01,Rhône,Auvergne-Rhône-Alpes,LFI-NFP,left,518,1
+PA841665,Denis,Fégné,M,1960,Sans profession déclarée,65-02,Hautes-Pyrénées,Occitanie,SOC,left,487,1
+PA841681,Thierry,Sother,M,1982,Cadres et professions intellectuelles supérieures,67-03,Bas-Rhin,Grand Est,SOC,left,462,1
+PA841693,Jean,Laussucq,M,1990,Cadres et professions intellectuelles supérieures,75-02,Paris,Ile-de-France,EPR,centre,,0
+PA841701,Léa,Balage El Mariky,F,1990,Cadres et professions intellectuelles supérieures,75-03,Paris,Ile-de-France,ECOS,left,523,1
+PA841709,Emmanuelle,Hoffman,F,1964,Cadres et professions intellectuelles supérieures,75-04,Paris,Ile-de-France,EPR,centre,312,1
+PA841713,Boris,Tavernier,M,1979,Cadres et professions intellectuelles supérieures,69-02,Rhône,Auvergne-Rhône-Alpes,ECOS,left,540,1
+PA841717,Sandrine,Runel,F,1979,Cadres et professions intellectuelles supérieures,69-04,Rhône,Auvergne-Rhône-Alpes,SOC,left,564,1
+PA841729,Abdelkader,Lahmar,M,1971,Cadres et professions intellectuelles supérieures,69-07,Rhône,Auvergne-Rhône-Alpes,LFI-NFP,left,519,1
+PA841737,Jonathan,Gery,M,1986,Professions intermédiaires,69-08,Rhône,Auvergne-Rhône-Alpes,RN,rn,016,1
+PA841745,Pascale,Bay,F,1956,Employés,69-09,Rhône,Auvergne-Rhône-Alpes,DR,right,,0
+PA841749,Tiffany,Joncour,F,1989,Professions intermédiaires,69-13,Rhône,Auvergne-Rhône-Alpes,RN,rn,083,1
+PA841761,Aurélien,Dutremble,M,1978,Employés,71-03,Saône-et-Loire,Bourgogne-Franche-Comté,RN,rn,128,1
+PA841769,Éric,Michoux,M,1959,"Artisans, commerçants, chefs d'entreprises",71-04,Saône-et-Loire,Bourgogne-Franche-Comté,UDR,rn,096,1
+PA841777,Arnaud,Sanvert,M,1983,Employés,71-05,Saône-et-Loire,Bourgogne-Franche-Comté,RN,rn,,0
+PA841801,Danièle,Carteron,F,1984,Cadres et professions intellectuelles supérieures,74-02,Haute-Savoie,Auvergne-Rhône-Alpes,EPR,centre,298,1
+PA841813,Florence,Herouin-Léautey,F,1972,Cadres et professions intellectuelles supérieures,76-01,Seine-Maritime,Normandie,SOC,left,461,1
+PA841825,Patrice,Martin,M,1963,Agriculteurs exploitants,76-06,Seine-Maritime,Normandie,RN,rn,071,1
+PA841833,David,Guerin,M,1966,Cadres et professions intellectuelles supérieures,76-09,Seine-Maritime,Normandie,HOR,centre,,0
+PA841837,Robert,Le Bourgeois,M,1969,Cadres et professions intellectuelles supérieures,76-10,Seine-Maritime,Normandie,RN,rn,031,1
+PA841845,Arnaud,Saint-Martin,M,1979,Professions intermédiaires,77-01,Seine-et-Marne,Ile-de-France,LFI-NFP,left,648,1
+PA841853,Céline,Hervieu,F,1993,Cadres et professions intellectuelles supérieures,75-11,Paris,Ile-de-France,SOC,left,430,1
+PA841869,Michel,Gonord,M,1955,Cadres et professions intellectuelles supérieures,77-03,Seine-et-Marne,Ile-de-France,DR,right,,0
+PA841873,Julien,Limongi,M,1996,Cadres et professions intellectuelles supérieures,77-04,Seine-et-Marne,Ile-de-France,RN,rn,122,1
+PA841885,Arnaud,Bonnet,M,1977,Professions intermédiaires,77-08,Seine-et-Marne,Ile-de-France,ECOS,left,534,1
+PA841893,Céline,Thiébault-Martinez,F,1974,Cadres et professions intellectuelles supérieures,77-09,Seine-et-Marne,Ile-de-France,SOC,left,552,1
+PA841919,Dieynaba,Diop,F,1974,Professions intermédiaires,78-09,Yvelines,Ile-de-France,SOC,left,420,1
+PA841927,Anne-Sophie,Ronceret,F,1978,Cadres et professions intellectuelles supérieures,78-10,Yvelines,Ile-de-France,EPR,centre,292,1
+PA841931,Laurent,Mazaury,M,1965,Cadres et professions intellectuelles supérieures,78-11,Yvelines,Ile-de-France,LIOT,other,394,1
+PA841947,Zahia,Hamdane,F,1965,Professions intermédiaires,80-02,Somme,Hauts-de-France,LFI-NFP,left,559,1
+PA841955,Matthias,Renault,M,1988,Cadres et professions intellectuelles supérieures,80-03,Somme,Hauts-de-France,RN,rn,089,1
+PA841973,Pierre-Henri,Carbonnel,M,1990,Agriculteurs exploitants,82-01,Tarn-et-Garonne,Occitanie,UDR,rn,098,1
+PA841981,Catherine,Rimbert,F,1968,Cadres et professions intellectuelles supérieures,84-05,Vaucluse,Provence-Alpes-Côte d'Azur,RN,rn,041,1
+PA841993,Dominique,Paillat,M,1958,Cadres et professions intellectuelles supérieures,85-02,Vendée,Pays de la Loire,HOR,centre,219,1
+PA842001,Guillaume,Bigot,M,1969,Cadres et professions intellectuelles supérieures,90-02,Territoire de Belfort,Bourgogne-Franche-Comté,RN,rn,110,1
+PA842013,Steevy,Gustave,M,1970,"Artisans, commerçants, chefs d'entreprises",91-03,Essonne,Ile-de-France,ECOS,left,541,1
+PA842029,Claire,Lejeune,F,1994,Professions intermédiaires,91-07,Essonne,Ile-de-France,LFI-NFP,left,607,1
+PA842037,Bérenger,Cernon,M,1988,Ouvriers,91-08,Essonne,Ile-de-France,LFI-NFP,left,620,1
+PA842045,Julie,Ozenne,F,1978,Cadres et professions intellectuelles supérieures,91-09,Essonne,Ile-de-France,ECOS,left,506,1
+PA842073,Gaëtan,Dussausaye,M,1994,Employés,88-02,Vosges,Grand Est,RN,rn,026,1
+PA842085,Sébastien,Humbert,M,1990,Cadres et professions intellectuelles supérieures,88-04,Vosges,Grand Est,RN,rn,081,1
+PA842097,Sophie-Laurence,Roy,F,1955,Cadres et professions intellectuelles supérieures,89-02,Yonne,Bourgogne-Franche-Comté,RN,rn,002,1
+PA842105,Raphaël,Arnault,M,1995,Employés,84-01,Vaucluse,Provence-Alpes-Côte d'Azur,LFI-NFP,left,560,1
+PA842117,Vincent,Jeanbrun,M,1984,Cadres et professions intellectuelles supérieures,94-07,Val-de-Marne,Ile-de-France,DR,right,,0
+PA842121,Nicolas,Tryzna,M,1987,Cadres et professions intellectuelles supérieures,94-07,Val-de-Marne,Ile-de-France,DR,right,184,1
+PA842125,Thomas,Lam,M,1981,"Artisans, commerçants, chefs d'entreprises",92-02,Hauts-de-Seine,Ile-de-France,HOR,centre,230,1
+PA842137,Stéphane,Séjourné,M,1985,Cadres et professions intellectuelles supérieures,92-09,Hauts-de-Seine,Ile-de-France,EPR,centre,,0
+PA842141,Élisabeth,de Maistre,F,1975,Cadres et professions intellectuelles supérieures,92-09,Hauts-de-Seine,Ile-de-France,DR,right,212,1
+PA842147,Christophe,Mongardien,M,1963,Cadres et professions intellectuelles supérieures,92-13,Hauts-de-Seine,Ile-de-France,EPR,centre,325,1
+PA842155,Aly,Diouara,M,1987,Cadres et professions intellectuelles supérieures,93-05,Seine-Saint-Denis,Ile-de-France,LFI-NFP,left,616,1
+PA842183,Benoît,Blanchard,M,1961,Cadres et professions intellectuelles supérieures,95-04,Val-d'Oise,Ile-de-France,HOR,centre,239,1
+PA842187,Gabrielle,Cathala,F,1992,Cadres et professions intellectuelles supérieures,95-06,Val-d'Oise,Ile-de-France,LFI-NFP,left,595,1
+PA842195,Romain,Eskenazi,M,1986,Cadres et professions intellectuelles supérieures,95-07,Val-d'Oise,Ile-de-France,SOC,left,458,1
+PA842211,Béatrice,Bellay,F,1975,Cadres et professions intellectuelles supérieures,972-03,Martinique,Martinique,SOC,left,418,1
+PA842227,Joseph,Rivière,M,1971,Employés,974-03,Réunion,Réunion,RN,rn,032,1
+PA842255,Anne,Sicard,F,1967,Cadres et professions intellectuelles supérieures,95-01,Val-d'Oise,Ile-de-France,RN,rn,066,1
+PA842263,Ayda,Hadizadeh,F,1982,Cadres et professions intellectuelles supérieures,95-02,Val-d'Oise,Ile-de-France,SOC,left,423,1
+PA842271,Emmanuel,Maurel,M,1973,Professions intermédiaires,95-03,Val-d'Oise,Ile-de-France,GDR,left,584,1
+PA842279,Anchya,Bamana,F,1971,Cadres et professions intellectuelles supérieures,976-02,Mayotte,Mayotte,RN,rn,025,1
+PA842299,Emmanuel,Tjibaou,M,1976,Cadres et professions intellectuelles supérieures,988-02,Nouvelle-Calédonie,Nouvelle-Calédonie,GDR,left,582,1
+PA842311,Vincent,Caure,M,1992,Cadres et professions intellectuelles supérieures,099-03,Français établis hors de France,Français établis hors de France,EPR,centre,384,1
+PA842323,Remi,Provendier,M,1971,Cadres et professions intellectuelles supérieures,099-11,Français établis hors de France,Français établis hors de France,EPR,centre,,0
+PA857021,Alim,Latrèche,M,1979,Cadres et professions intellectuelles supérieures,38-01,Isère,Auvergne-Rhône-Alpes,EPR,centre,397,1
+PA870009,Lionel,Duparay,M,1981,Cadres et professions intellectuelles supérieures,71-05,Saône-et-Loire,Bourgogne-Franche-Comté,DR,right,209,1
+PA870010,Sébastien,Martin,M,1977,Cadres et professions intellectuelles supérieures,71-05,Saône-et-Loire,Bourgogne-Franche-Comté,DR,right,,0
+PA878242,Antoine,Valentin,M,1992,"Artisans, commerçants, chefs d'entreprises",74-03,Haute-Savoie,Auvergne-Rhône-Alpes,UDR,rn,102,1
+PA879389,Marie-Philippe,Lubet,F,1957,,45-01,Loiret,Centre-Val de Loire,EPR,centre,304,1
+PA942,Charles,de Courson,M,1952,Cadres et professions intellectuelles supérieures,51-05,Marne,Grand Est,LIOT,other,383,1

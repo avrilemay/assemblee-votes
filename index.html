@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Votes in the Assembly</title>
+  <link rel="stylesheet" href="style.css?v=53o">
+  <script>if (location.search.includes("raf")) window.requestAnimationFrame = f => setTimeout(() => f(performance.now()), 16);</script>
+  <script src="js/d3.v7.min.js"></script>
+</head>
+<body>
+  <nav id="nav"><span>Votes in the French National Assembly, 17th legislature</span> <a href="#ecran">Constituency profiles</a> <a href="#qui">Voting profiles</a></nav>
+  <div id="ecran">
+  <header>
+    <h2>Constituency profiles</h2>
+    <div id="cmds">
+      <label><span class="formLb">Postcode</span> <input type="text" id="cp" size="6" maxlength="5"></label>
+      <label><span class="formLb">Deputy</span> <input type="text" id="nom" size="24" list="deputes"></label>
+      <datalist id="deputes"></datalist>
+      <span>
+        <input type="button" id="plus" value="+">
+        <input type="button" id="moins" value="−">
+        <input type="button" id="france" value="All of France">
+      </span>
+    </div>
+    <div id="choix"></div>
+  </header>
+
+  <main>
+    <div id="gauche">
+      <div id="vues">
+        <label><input type="radio" name="vue" value="cartogramme" checked><span>Cartogram</span></label>
+        <label><input type="radio" name="vue" value="carte"><span>Map</span></label>
+      </div>
+      <svg id="carte"></svg>
+      <svg id="bande"></svg>
+      <div id="info">&nbsp;</div>
+    </div>
+
+    <div id="panneau">
+      <svg id="panneau-haut" class="fleche" viewBox="0 0 20 10"><path d="M2,8L10,2L18,8"></path></svg>
+      <div id="sieges">
+        <h2>Seats by bloc and group</h2>
+        <svg id="barres"></svg>
+      </div>
+
+      <div id="profil" hidden>
+        <div class="tete">
+          <svg id="icone" viewBox="0 0 100 100"><path></path></svg>
+          <div>
+            <h2 id="profil-nom"></h2>
+            <p id="profil-lieu"></p>
+          </div>
+        </div>
+        <h2 class="sous">Among the 577 constituencies</h2>
+        <span class="formLb">Grey: the 577 constituencies · grey line: national median · coloured line: this one</span>
+        <div id="cadre-indic"><svg id="comparaison"></svg></div>
+        <p><input type="button" id="retour" value="All of France"></p>
+      </div>
+      <svg id="panneau-bas" class="fleche" viewBox="0 0 20 10"><path d="M2,2L10,8L18,2"></path></svg> <!-- more indicators below -->
+    </div>
+  </main>
+  </div>
+
+
+  <section id="qui">
+    <h2>Voting profiles</h2>
+    <div class="cmds">
+      <label><span class="formLb">Topic</span> <select id="theme"></select></label>
+      <span id="traits"><span class="formLb">Links</span>
+        <label><input type="checkbox" value="groupe" checked> <span class="formLb">within a group</span></label>
+        <label><input type="checkbox" value="bloc" checked> <span class="formLb">between groups of a bloc</span></label>
+        <label><input type="checkbox" value="hors" checked> <span class="formLb">between blocs</span></label>
+        <label><input type="checkbox" id="disperses" checked> <span class="formLb">with LIOT and non-attached</span></label>
+      </span>
+      <label><span class="formLb">Closest per deputy: <span id="nb-proches">5</span></span>
+        <input type="range" id="proches" min="1" max="15" value="5"></label>
+      <label><input type="checkbox" id="hors-groupe"> <span class="formLb">outside the group</span></label>
+      <input type="button" id="sans-choix" value="Clear the selected deputy" disabled>
+    </div>
+    <div id="duo">
+      <!-- hover texts above each view, not on the drawing -->
+      <div id="bulle-cercle" class="bulle"></div>
+      <div id="bulle-matrice" class="bulle"></div> <!--keeps matrix at same height as circle, text only when no room in the triangle-->
+      <svg id="cercle"></svg>
+      <svg id="matrice"></svg>
+    </div>
+  </section>
+
+  <script src="js/carte.js?v=42w"></script>
+  <script src="js/accords.js?v=2"></script>
+  <script src="js/cercle.js?v=9g"></script>
+  <script src="js/matrice.js?v=34l"></script>
+  <script src="js/profil.js?v=2"></script>
+  <script src="js/main.js?v=53e"></script>
+  <!-- tiny pastel arrows : more page below/above -->
+  <svg id="vers-haut" class="fleche" viewBox="0 0 20 10"><path d="M2,8L10,2L18,8"></path></svg>
+  <svg id="vers-bas" class="fleche" viewBox="0 0 20 10"><path d="M2,2L10,8L18,2"></path></svg>
+</body>
+</html>

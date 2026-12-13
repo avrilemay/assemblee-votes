@@ -5,7 +5,7 @@ const TRAIT = 0.6;
 function creerMatrice(d) {
   const svg = d3.select("#matrice");
   const g = svg.append("g");
-  // hover text in the empty triangel
+  // hover text in the empty triangle
   const fo = g.append("foreignObject").attr("class", "bulle"), bulle = fo.append("xhtml:div");
   const dessus = d3.select("#bulle-matrice");
   let place = null;

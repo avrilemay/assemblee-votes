@@ -12,7 +12,7 @@ function creerCarte(d, on) {
   let W, H, carto = false;
   let noms;
 
-  // vacant seats hatchd
+  // vacant seats hatched
   svg.append("defs").append("pattern").attr("id", "hachures").attr("patternUnits", "userSpaceOnUse").attr("width", 4).attr("height", 4)
     .attr("patternTransform", "rotate(45)").call(p => { p.append("rect").attr("width", 4).attr("height", 4).attr("fill", "#fff");
                                                          p.append("line").attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", 4).attr("stroke", "#888").attr("stroke-width", 1.5); });
@@ -64,7 +64,7 @@ function creerCarte(d, on) {
       .on("click", () => on.clic(idDe(el), el));
   }
 
-  // square postions
+  // square positions
   const cote = s => 2 * 0.886 * s.k * Math.sqrt(popMoyenne);
   const AUTOUR = {"099": [0, 0.02, 4], "975": [0, 0.22], "971": [0, 0.30], "977": [1, 0.30], "972": [0, 0.39], "973": [1, 0.39],
                   "987": [0, 0.52], "988": [1, 0.52], "986": [0, 0.60], "974": [-1, 0.70, 3], "976": [-1, 0.83]};

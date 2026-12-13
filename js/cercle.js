@@ -73,7 +73,7 @@ function creerCercle(d, on) {
       .style("fill", l => d3.color(d.nuance(l.data.p.group)).darker(0.6))
       .text(l => nom(l.data.p));
 
-    // rings of groups + blocks
+    // rings of groups + blocs
     const r0 = R + 5 + d3.max(noms.nodes(), t => t.getComputedTextLength()) + 6;
     const bord = f => [d3.min(f.leaves(), l => l.x) - pas / 2, d3.max(f.leaves(), l => l.x) + pas / 2];
     const bas = f => Math.cos(d3.mean(bord(f))) < 0;

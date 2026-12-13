@@ -153,7 +153,7 @@ Promise.all([
     envol(id, source || carte.element(id) || document.getElementById("nom"));
   }
 
-  // outline flys to the panel
+  // outline flies to the panel
   function envol(id, source) {
     const f = contours.features.find(f => f.properties.district_id === id);
     const forme = f ? d3.geoPath(d3.geoConicConformal().parallels([44, 49]).rotate([-3, 0]).fitExtent([[4, 4], [96, 96]], f))(f)

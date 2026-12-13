@@ -16,12 +16,12 @@ function creerMatrice(d) {
     const touche = (a, b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
     const obstacles = g.selectAll("text.colonne, g.case rect").nodes().map(e => e.getBoundingClientRect());
     fo.attr("x", 0).attr("y", 0).attr("width", 2000).attr("height", 1000);
-    const large = bulle.node().getBoundingClientRect().width + 2, haut0 = 6 - haut;
+    const large = bulle.node().offsetWidth + 2, haut0 = 6 - haut;
     const libre = y => { fo.attr("y", y); return !obstacles.some(o => touche(o, bulle.node().getBoundingClientRect())); };
     for (let j = 1; j < place.k; j++) {
       const w = Math.min(large, droite - (pos(j) + c / 2 + 4));
       bulle.style("width", w + "px");
-      fo.attr("x", droite - w).attr("width", w).attr("height", bulle.node().getBoundingClientRect().height + 2);
+      fo.attr("x", droite - w).attr("width", w).attr("height", bulle.node().offsetHeight + 2);
       if (!libre(haut0)) continue;
       let bas = haut0, fin = pos(place.k - 1);
       while (fin - bas > 2) { const y = (bas + fin) / 2; if (libre(y)) bas = y; else fin = y; }
